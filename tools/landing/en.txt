@@ -1,0 +1,103 @@
+<html lang="ru"> ||| <html lang="en">
+HSR Chest Overlay — карта сундуков Honkai: Star Rail поверх игры ||| HSR Chest Overlay — Honkai: Star Rail chest map on top of the game
+Карта всех сундуков, головоломок и коллекционных предметов Honkai: Star Rail прямо поверх игры. Карта сама следует за персонажем, сундуки — на мини-карте. История прыжков, прокачка, сборки и оценка реликвий. ||| A map of every Honkai: Star Rail chest, puzzle and collectible right on top of the game. The map follows your character, chests are shown on the minimap. Warp history, planner, builds and relic scoring.
+HSR Chest Overlay — карта сундуков поверх игры ||| HSR Chest Overlay — chest map on top of the game
+Все сундуки Honkai: Star Rail на карте поверх игры. Отслеживание по мини-карте, маршрут, прыжки, прокачка. ||| Every Honkai: Star Rail chest on a map over the game. Minimap tracking, routes, warps, planner.
+>Возможности< ||| >Features<
+>Новое в 2.1< ||| >New in 2.1<
+>Цены< ||| >Prices<
+>Отзывы< ||| >Reviews<
+>Вопросы< ||| >FAQ<
+>Скачать< ||| >Download<
+Версия <span ||| Version <span
+<h1>Карта <em>всех сундуков</em> Honkai: Star Rail — прямо поверх игры</h1> ||| <h1>A map of <em>every chest</em> in Honkai: Star Rail — right on top of the game</h1>
+Сундуки, головоломки и коллекционные предметы всех миров на карте поверх игры. Карта сама следует за персонажем, а сундуки рисуются прямо на мини-карте. ||| Chests, puzzles and collectibles of every world on a map over the game. The map follows your character, and chests are drawn right on the in-game minimap.
+⬇ Скачать для Windows ||| ⬇ Download for Windows
+🔑 Ключ — от <span class="js-from">99 ₽</span> ||| 🔑 Key — from <span class="js-from">99 ₽</span>
+Ключи на 7, 14, 30 дней или навсегда · выдаются автоматически на FunPay · обновления бесплатны ||| Keys for 7, 14, 30 days or lifetime · delivered automatically on FunPay · free updates
+Главное окно HSR Chest Overlay ||| HSR Chest Overlay main window
+<span>сундука на карте</span> ||| <span>chests on the map</span>
+<span>локации в 8 мирах</span> ||| <span>locations in 8 worlds</span>
+<span>2D-уровней и помещений</span> ||| <span>2D levels and rooms</span>
+<b>≈4 600</b><span>меток всего</span> ||| <b>≈4,600</b><span>markers in total</span>
+<b>2 072</b> ||| <b>2,072</b>
+Что умеет программа ||| What it does
+Всё, чтобы собрать каждый сундук и не тратить время на поиски по сторонним сайтам. ||| Everything you need to collect every chest without searching third-party sites.
+<b>Карта поверх игры</b><p>Все сундуки, головоломки, материалы для чтения, пузыри памяти и якоря — на каждой локации и каждом этаже.</p> ||| <b>A map over the game</b><p>All chests, puzzles, readables, memory bubbles and anchors — for every location and every floor.</p>
+<b>Карта сама следует за вами</b><p>Программа узнаёт место по мини-карте на экране и показывает, где персонаж — не нужно искать себя на карте.</p> ||| <b>The map follows you</b><p>The app recognises the place from the minimap on screen and shows where your character is — no need to look for yourself.</p>
+<b>Сундуки на мини-карте</b><p>Значки несобранных сундуков прямо на мини-карте игры, стрелка и расстояние до ближайшего, тихий звук рядом с ним.</p> ||| <b>Chests on the minimap</b><p>Icons of uncollected chests right on the in-game minimap, an arrow and distance to the nearest one, a soft sound next to it.</p>
+<b>Отметка по клавише F</b><p>Открыли сундук — он отмечается сам. Прогресс виден по каждой локации, ошибочную отметку легко отменить.</p> ||| <b>Marked with the F key</b><p>Open a chest and it is marked by itself. Progress is shown for every location, and a wrong mark is easy to undo.</p>
+<b>Маршрут по сундукам</b><p>Путь по несобранным сундукам — от вашей позиции или от якоря, с телепортами, где так быстрее, и переходом на следующий этаж.</p> ||| <b>Chest route</b><p>A path through uncollected chests — from your position or an anchor, with teleports where it is faster, and on to the next floor.</p>
+<b>2D-уровни и помещения</b><p>Двумерные уровни, сны и особые помещения — со своими картами и счётчиком несобранного.</p> ||| <b>2D levels and rooms</b><p>2D levels, dreams and special rooms — each with its own map and a counter of what is left.</p>
+<b>Персонажи и реликвии</b><p>Лучшие сборки для каждого героя, оценка ваших реликвий в процентах, калькулятор урона и мета-команды.</p> ||| <b>Characters and relics</b><p>Best builds for every character, a percentage score for your relics, a damage calculator and meta teams.</p>
+<b>Прогресс не потеряется</b><p>Синхронизация между вашими компьютерами, резервные копии и сохранение в файл. После скачивания карт работает без интернета.</p> ||| <b>Your progress is safe</b><p>Sync between your PCs, backups and export to a file. Once the maps are downloaded it works offline.</p>
+<b>Удобно каждый день</b><p>Русский и английский язык, тёмная и светлая тема, горячие клавиши, обновление в один клик.</p> ||| <b>Comfortable every day</b><p>English and Russian, dark and light themes, hotkeys, one-click updates.</p>
+Новое в версии 2.1 ||| New in version 2.1
+Карта стала умнее, а «Прыжки», «Прокачка» и «Сегодня» — полезнее каждый день. ||| The map got smarter, and Warps, Planner and Today are more useful every day.
+<h3>Прыжки</h3><p>История круток прямо из игры — без пароля и входа в аккаунт.</p> ||| <h3>Warps</h3><p>Your warp history straight from the game — no password or account login.</p>
+Сколько осталось до гаранта на каждом баннере и выиграли ли 50/50 ||| Pity left on every banner and whether you won the 50/50
+<b>Копилка:</b> хватит ли нефрита на следующий баннер и шанс получить персонажа ||| <b>Savings:</b> is your Jade enough for the next banner, and your chance to get the character
+<b>Удача:</b> график ваших 5★ и сравнение со средним игроком ||| <b>Luck:</b> a chart of your 5★ pulls compared with the average player
+Вся история с поиском, траты по баннерам, несколько аккаунтов ||| Full history with search, spending per banner, several accounts
+Раздел «Прыжки» ||| Warps section
+<h3>Прокачка</h3><p>Выберите персонажа и цель — программа посчитает все материалы.</p> ||| <h3>Planner</h3><p>Pick a character and a goal — the app counts all the materials.</p>
+Уровень и возвышение, навыки, следы и световой конус — с книгами опыта и кредитами ||| Level and ascension, skills, traces and Light Cone — with EXP books and credits
+<b>В один клик</b> из раздела «Персонажи»: текущая прокачка подставится сама ||| <b>One click</b> from the Characters page: your current build is filled in automatically
+Сколько дней энергии нужно и куда потратить её сегодня ||| How many days of Trailblaze Power you need and where to spend it today
+Впишите, сколько уже есть, — увидите, сколько осталось добыть ||| Enter what you already have and see what is left to farm
+Раздел «Прокачка» ||| Planner section
+<h3>«Сегодня» на главной</h3><p>Всё про текущий день — одним взглядом.</p> ||| <h3>Today on the home screen</h3><p>Everything about the current day at a glance.</p>
+Баннеры и события с таймерами, сброс Зала забвения и других испытаний ||| Banners and events with timers, Memory of Chaos and other endgame resets
+<b>Уведомления Windows:</b> энергия, конец недели, промокоды ||| <b>Windows notifications:</b> Trailblaze Power, end of the week, promo codes
+Галочки ежедневных и недельных дел, можно добавить свои ||| Daily and weekly checklists, add your own items
+Свежие промокоды — активация в один клик ||| Fresh promo codes — redeem in one click
+Блок «Сегодня» ||| Today block
+<b>📸 «Что осталось»</b>Список несобранных сундуков локации с фото от игроков. ||| <b>📸 What's left</b>A list of uncollected chests in the location with player photos.
+<b>🔄 Синхронизация</b>Одинаковый прогресс на всех ваших компьютерах. ||| <b>🔄 Sync</b>The same progress on all your PCs.
+<b>🪟 Мини-окно</b>Маленькая карта в углу экрана, которая не мешает игре. ||| <b>🪟 Mini window</b>A small map in the corner of the screen that stays out of the way.
+<b>⚡ Быстрее и надёжнее</b>Слежение не теряется после боя, маленькие обновления. ||| <b>⚡ Faster and more reliable</b>Tracking survives combat, updates are small.
+Как это выглядит в игре ||| How it looks in game
+Окно-карта висит поверх игры: его можно двигать, менять размер и прозрачность или сделать «прозрачным для мыши». ||| The map window floats over the game: move it, resize it, change its opacity or make it click-through.
+Оверлей поверх игры ||| Overlay on top of the game
+Персонажи и реликвии ||| Characters and relics
+<h2>Цены</h2> ||| <h2>Prices</h2>
+Программа скачивается бесплатно, а «Прыжки», «Прокачка» и «Сегодня» работают без ключа. Карта сундуков, отслеживание и разделы с персонажами открываются ключом — он приходит сразу после оплаты на FunPay, автоматически. ||| The app is free to download, and Warps, Planner and Today work without a key. The chest map, tracking and character pages are unlocked with a key — it arrives automatically right after payment on FunPay.
+<span>7 дней</span> ||| <span>7 days</span>
+<span>14 дней</span> ||| <span>14 days</span>
+<span>30 дней</span> ||| <span>30 days</span>
+<span>Навсегда</span> ||| <span>Lifetime</span>
+>Купить</a> ||| >Buy</a>
+<em class="tag">Выгоднее всего</em> ||| <em class="tag">Best value</em>
+Срок считается с момента активации, а не покупки. Продление добавляет дни к оставшимся. Все обновления — бесплатно. ||| The term starts at activation, not at purchase. Renewing adds days to the remaining ones. All updates are free.
+<h2>Отзывы</h2> ||| <h2>Reviews</h2>
+Все отзывы — настоящие, от покупателей на FunPay. Почитайте, что пишут, прежде чем покупать. ||| All reviews are real, from buyers on FunPay. Read what they say before you buy.
+⭐ Отзывы покупателей Zikzak283 ||| ⭐ Zikzak283 buyer reviews
+Оценки и комментарии видны на странице продавца — их нельзя изменить или удалить. ||| Ratings and comments are shown on the seller page — they cannot be edited or deleted.
+Читать отзывы на FunPay ||| Read reviews on FunPay
+https://funpay.com/users/8419006/ ||| https://funpay.com/en/users/8419006/
+https://funpay.com/lots/offer?id=81236897 ||| https://funpay.com/en/lots/offer?id=81236897
+<h2>Как начать</h2> ||| <h2>Getting started</h2>
+<b>Скачайте и установите</b><p>Запустите установщик. Если Windows покажет «Windows защитил ваш компьютер» — нажмите «Подробнее» → «Выполнить в любом случае».</p> ||| <b>Download and install</b><p>Run the installer. If Windows shows “Windows protected your PC”, click “More info” → “Run anyway”.</p>
+<b>Купите ключ</b><p>Выберите срок на FunPay — ключ придёт в чат сразу после оплаты.</p> ||| <b>Buy a key</b><p>Choose a term on FunPay — the key arrives in the chat right after payment.</p>
+<b>Активируйте и играйте</b><p>Вставьте ключ в разделе «Активация» и нажмите «Играть». Короткое обучение покажет, что где.</p> ||| <b>Activate and play</b><p>Paste the key on the Activation page and press Play. A short tour shows where everything is.</p>
+<h2>Частые вопросы</h2> ||| <h2>FAQ</h2>
+<summary>Могут ли за это забанить?</summary><p>Программа не изменяет файлы игры, не читает и не меняет её память и не нажимает клавиши за вас. Она только смотрит на изображение мини-карты на экране (как запись экрана) и рисует своё окно поверх игры. Но это неофициальная программа, а HoYoverse не одобряет сторонние программы, поэтому дать гарантию никто не может — пользуйтесь на свой риск.</p> ||| <summary>Can I get banned for this?</summary><p>The app does not modify game files, does not read or change game memory and does not press keys for you. It only looks at the minimap image on screen (like screen recording) and draws its own window over the game. Still, it is an unofficial app and HoYoverse does not approve third-party software, so nobody can give a guarantee — use it at your own risk.</p>
+<summary>Какие требования?</summary><p>Windows 10 или 11 (64-бит). Игра должна быть в режиме «Оконный» или «Без рамки» — поверх полноэкранного режима окна не показываются. Мощный компьютер не нужен: пока персонаж стоит, программа почти не нагружает процессор.</p> ||| <summary>What are the requirements?</summary><p>Windows 10 or 11 (64-bit). The game must run in Windowed or Borderless mode — windows cannot be shown over exclusive fullscreen. No powerful PC needed: while your character stands still the app barely uses the CPU.</p>
+<summary>Нужен ли интернет?</summary><p>Нужен, чтобы скачать карты и обновления. Если скачать все карты заранее (раздел «Карты»), программа работает и без интернета. При активации ключ может один раз проверяться через интернет.</p> ||| <summary>Do I need the internet?</summary><p>Only to download maps and updates. If you download all maps in advance (Maps page), the app works offline. The key may be checked online once at activation.</p>
+<summary>Антивирус или Windows ругается на установщик</summary><p>Установщик не подписан платным сертификатом, поэтому Windows SmartScreen предупреждает о «неизвестном издателе». Нажмите «Подробнее» → «Выполнить в любом случае». Скачивайте программу только с этой страницы или со страницы релизов на GitHub.</p> ||| <summary>My antivirus or Windows warns about the installer</summary><p>The installer is not signed with a paid certificate, so Windows SmartScreen warns about an “unknown publisher”. Click “More info” → “Run anyway”. Download the app only from this page or from the GitHub releases page.</p>
+<summary>Можно ли пользоваться на нескольких компьютерах?</summary><p>Да, ключ работает на двух ваших компьютерах, а прогресс между ними синхронизируется (включается в настройках). Если сменили компьютер и ключ не активируется — напишите продавцу на FunPay, привязку сбросят.</p> ||| <summary>Can I use it on several PCs?</summary><p>Yes, a key works on two of your PCs, and progress syncs between them (turn it on in Settings). If you changed your PC and the key does not activate, message the seller on FunPay and the binding will be reset.</p>
+<summary>Обновления платные?</summary><p>Нет. Пока ключ действует, все новые версии бесплатны и ставятся в один клик прямо из программы.</p> ||| <summary>Are updates paid?</summary><p>No. While your key is valid, all new versions are free and install in one click right from the app.</p>
+<summary>Что-то не работает — куда писать?</summary><p>В программе: «О программе» → «Сообщить о проблеме» — отчёт сохранится на рабочий стол (ключа и паролей в нём нет). Отправьте его в чат FunPay продавцу ||| <summary>Something doesn't work — who do I contact?</summary><p>In the app: About → Report a problem — the report is saved to your desktop (it contains no key or passwords). Send it to the seller in FunPay chat:
+Соберите каждый сундук ||| Collect every chest
+«Прыжки», «Прокачка» и «Сегодня» работают без ключа — попробуйте, а ключ купите, когда захочется карту сундуков. ||| Warps, Planner and Today work without a key — try them, and buy a key when you want the chest map.
+🔑 Купить ключ ||| 🔑 Buy a key
+. Неофициальная фанатская программа. ||| . Unofficial fan-made app.
+Honkai: Star Rail © HoYoverse. Программа не связана с HoYoverse. ||| Honkai: Star Rail © HoYoverse. Not affiliated with HoYoverse.
+Метки и карты — star-rail-map.appsample.com, HoYoLAB · Сборки — HSR Optimizer (MIT) · Материалы — StarRailRes · Промокоды — hoyo-codes.seria.moe ||| Markers and maps — star-rail-map.appsample.com, HoYoLAB · Builds — HSR Optimizer (MIT) · Materials — StarRailRes · Promo codes — hoyo-codes.seria.moe
+/* 2.1: отзывы и язык */ ||| /* 2.1: reviews and language */
+var ru = function (p) { return p && typeof p === 'object' ? (p.ru || p.en || '') : (p || ''); }; ||| var ru = function (p) { return p && typeof p === 'object' ? (p.en || p.ru || '') : (p || ''); };
+var days = function (n) { var m10 = n % 10, m100 = n % 100; return n + ' ' + (m10 === 1 && m100 !== 11 ? 'день' : (m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14) ? 'дня' : 'дней')); }; ||| var days = function (n) { return n + (n === 1 ? ' day' : ' days'); };
+'<em class="tag">Выгоднее всего</em>' ||| '<em class="tag">Best value</em>'
+(life ? 'Навсегда' : days(p.days)) ||| (life ? 'Lifetime' : days(p.days))
+" target="_blank" rel="noopener">Купить</a></div>' ||| " target="_blank" rel="noopener">Buy</a></div>'
+/* оставляем цены по умолчанию */ ||| /* keep default prices */

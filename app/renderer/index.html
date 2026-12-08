@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' app: data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; worker-src 'self' blob:; media-src 'self' blob: mediastream:; connect-src 'self' app:">
+<title>HSR Chest Overlay</title>
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="relic-scan.css">
+</head>
+<body>
+<div id="app">
+  <header id="titlebar">
+    <div class="tb-left">
+      <img src="icon.png" class="logo" alt="" draggable="false" title="HSR Chest Overlay · автор: z1kzak">
+      <button id="btnMap" class="mapbtn" title="Выбрать локацию (Ctrl+F)"><span id="mapName">Загрузка…</span><i class="caret"></i></button>
+    </div>
+    <div class="tb-actions">
+      <button id="btnTrack" class="ib" title="Отслеживание позиции по мини-карте (Ctrl+Shift+T)"></button>
+      <button id="btnFollow" class="ib" title="Карта следует за персонажем (Ctrl+Shift+L)"></button>
+      <button id="btnRoute" class="ib" title="Маршрут по несобранным сундукам"></button>
+      <button id="btnFilter" class="ib" title="Фильтр и поиск"></button>
+      <button id="btnMore" class="ib" title="Ещё: прогресс исследования, радар, резервные копии"></button>
+      <button id="btnSettings" class="ib" title="Настройки"></button>
+      <button id="btnCT" class="ib" title="Клики сквозь окно — мышь управляет игрой (Ctrl+Shift+X)"></button>
+      <button id="btnHide" class="ib" title="Скрыть оверлей (Ctrl+Shift+M)"></button>
+      <button id="btnClose" class="ib danger" title="Закрыть программу"></button>
+    </div>
+  </header>
+  <div id="subbar">
+    <div id="floors"></div>
+    <div id="progress" title="Прогресс исследования этой локации — нажмите, чтобы открыть подробности"></div>
+  </div>
+  <div id="nestbar" class="hidden"></div>
+  <main id="mapwrap">
+    <div id="map"></div>
+    <div id="crosshair"></div>
+    <div id="compactBar"><span id="compactName"></span><span id="compactProg"></span></div>
+    <aside id="panel" class="hidden">
+      <div class="panel-head"><h2 id="panelTitle"></h2><button id="panelClose" class="ib" title="Закрыть (Esc)"></button></div>
+      <div id="panelBody"></div>
+    </aside>
+    <div id="pop" class="hidden"></div>
+    <div id="menu" class="hidden"></div>
+    <div id="portalChip" class="hidden"></div>
+    <div id="backChip" class="hidden"></div>
+    <div id="ctBadge">Клики сквозь окно · Ctrl+Shift+X — выключить</div>
+    <div id="lightbox" class="hidden"></div>
+  </main>
+  <footer id="status">
+    <span id="stTrack" class="st"></span>
+    <span id="stInfo" class="st right"></span>
+  </footer>
+  <div id="toasts"></div>
+  <div id="modal" class="hidden"></div>
+</div>
+<script src="vendor/leaflet.js"></script>
+<script src="i18n.js"></script>
+<script src="i18n-en.js"></script>
+<script src="themes.js"></script>
+<script src="ring.js"></script>
+<script src="tracker.js"></script>
+<script src="app.js"></script>
+<script src="relic-scan.js"></script>
+</body>
+</html>

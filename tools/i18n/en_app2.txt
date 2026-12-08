@@ -1,0 +1,341 @@
+заметок: ||| notes:
+По мирам ||| By world
+Осталось в этой локации ||| Left in this location
+»: сундуков ||| ”: chests
+Отложено ( ||| Postponed (
+Мои метки ( ||| My markers (
+Экспорт ||| Export
+Таблица CSV (Excel) ||| CSV table (Excel)
+Резервный файл JSON ||| JSON backup file
+Резервные копии ||| Backups
+папка ||| folder
+Копия прогресса делается автоматически раз в день (хранятся последние 14), а также перед восстановлением. ||| A progress backup is made automatically once a day (the last 14 are kept) and before every restore.
+Создать копию сейчас ||| Back up now
+Обновления ||| Updates
+Новые метки и локации появляются сами. Новую версию программы просто установите поверх старой — прогресс сохранится. ||| New markers and locations appear by themselves. Install a new program version over the old one — your progress is kept.
+свернуть ||| collapse
+развернуть ||| expand
+Все сундуки этой локации собраны 🎉 ||| All chests in this location are collected 🎉
+Кнопка «⏸ Отложить» в описании метки — для сундуков, которые пока нельзя взять (головоломка, ключ, сюжет). ||| The “⏸ Postpone” button in a marker card is for chests you can't get yet (puzzle, key, story).
+Правый клик по пустому месту карты → «Поставить свою метку». ||| Right-click an empty spot on the map → “Place my marker”.
+отмечено ||| marked
+, отложено ||| , postponed
+, своих ||| , custom
+вручную ||| manual
+до восстановления ||| before restore
+Восстановить ||| Restore
+Копий пока нет. ||| No backups yet.
+Резервная копия создана ||| Backup created
+Нечего сохранять — прогресс пуст ||| Nothing to save — progress is empty
+Восстановить прогресс ||| Restore progress
+Заменить текущий прогресс копией? Текущее состояние будет сохранено отдельной копией «до восстановления». ||| Replace current progress with the backup? The current state is saved as a separate “before restore” backup.
+Не удалось прочитать копию ||| Could not read the backup
+Прогресс восстановлен ||| Progress restored
+Локация ||| Location
+Тип ||| Type
+Название ||| Name
+Статус ||| Status
+Дата отметки ||| Marked on
+Заметка ||| Note
+не собрано ||| not collected
+Таблица сохранена: ||| Table saved:
+строк ||| rows
+Нажмите клавишу… ||| Press a key…
+Нажмите сочетание… ||| Press a combination…
+Нужен Ctrl / Alt / Shift ||| Ctrl / Alt / Shift required
+Сочетание ||| Combination
+выучен на этом ПК ||| learned on this PC
+по скриншотам игроков ||| from player screenshots
+найден автоматически ||| found automatically
+примерно, уточнится сам ||| approximate, refines itself
+настроена (радиус ||| set up (radius
+% высоты экрана) ||| % of screen height)
+не настроена ||| not set up
+Вид ||| Look
+Клавиши ||| Keys
+Авто-отметка ||| Auto-mark
+Радар и маршрут ||| Radar & route
+Данные ||| Data
+Тема оформления ||| Theme
+сбросить ||| reset
+Основной цвет ||| Main color
+Второй цвет (позиция, маршрут) ||| Second color (position, route)
+Масштаб интерфейса ||| Interface scale
+Углы кнопок и окон ||| Button and window corners
+Строгие ||| Sharp
+Скруглённые ||| Rounded
+Звёздный узор на фоне панелей ||| Star pattern on panel backgrounds
+Окно ||| Window
+Непрозрачность ||| Opacity
+Непрозрачность при кликах сквозь окно ||| Opacity in click-through mode
+Поверх всех окон (поверх игры) ||| Always on top (over the game)
+Компактный режим (только карта) ||| Compact mode (map only)
+Скрывать окно от записи экрана (OBS, Discord, отслеживание) ||| Hide the window from screen capture (OBS, Discord, tracking)
+«Клики сквозь окно» — мышь управляет игрой, а оверлей только показывает карту. Включается кнопкой ||| “Click-through”: the mouse controls the game and the overlay only shows the map. Toggle with the button
+Метки на карте ||| Map markers
+Размер иконок ||| Icon size
+Вид иконок ||| Icon style
+Булавки, как на сайте ||| Pins, like on the website
+Круглые значки ||| Round icons
+Иконки меньше при отдалении карты ||| Smaller icons when zoomed out
+Цветная обводка: ||| Colored outline:
+ценные ||| bountiful
+роскошные ||| precious
+Группировать метки при отдалении (число — сколько не собрано) ||| Group markers when zoomed out (number = uncollected)
+Группировать, пока масштаб меньше ||| Group while zoom is below
+Фото и советы игроков в карточке метки (нужен интернет) ||| Player photos and tips in the marker card (needs internet)
+Фото — скриншоты игроков с сайта star-rail-map.appsample.com: где лежит сундук и как к нему пройти. Есть не у всех меток. Нажмите на фото, чтобы открыть его крупно. ||| Photos are player screenshots from star-rail-map.appsample.com: where the chest is and how to get there. Not every marker has them. Click a photo to enlarge it.
+как в теме ||| as in theme
+Прятать, когда игра не активна (Alt+Tab в браузер и т.п.) ||| Hide when the game isn't active (Alt+Tab to a browser, etc.)
+по умолчанию ||| defaults
+Нажмите на поле и затем сочетание. ||| Click a field, then press a combination.
+— отключить, ||| — disable,
+— отмена. Работают и в игре. ||| — cancel. They work in the game too.
+Записать 15 кадров мини-карты и результаты распознавания в папку — их можно отправить автору, если позиция находится плохо ||| Save 15 minimap frames and recognition results to a folder — send them to the author if the position is found poorly
+Забыть масштабы, выученные на этом компьютере ||| Forget scales learned on this computer
+Программа находит персонажа по мини-карте на экране — только читает изображение экрана, ничего не меняет в игре. ||| The program finds your character via the on-screen minimap — it only reads the screen image and changes nothing in the game.
+Включить отслеживание позиции ||| Enable position tracking
+Монитор с игрой ||| Game monitor
+Мини-карта: ||| Minimap:
+Настроить… ||| Set up…
+Автоматически переключать этаж ||| Switch floors automatically
+Локация определяется сама: после телепорта, входа в здание или 2D-уровень карта переключится автоматически. Можно спокойно смотреть другие карты — слежение не собьётся, а кнопка «Вернуться» вернёт к персонажу. ||| The location is detected automatically: after a teleport, entering a building or a 2D level the map switches by itself. You can browse other maps — tracking won't break, and “Return” brings you back to your character.
+Дополнительно ||| Advanced
+Масштаб мини-карты здесь: ||| Minimap scale here:
+Подобрать ||| Find
+Масштаб вручную ||| Manual scale
+Порог уверенности ||| Confidence threshold
+Кадров в секунду ||| Frames per second
+Показать, что видит программа ||| Show what the program sees
+Записать диагностику ||| Save diagnostics
+Сбросить масштабы ||| Reset scales
+В открытом поле без ориентиров (вода, пустые площади) позиция может находиться не сразу — пройдите немного рядом со стенами, углами, лестницами. ||| In open areas without landmarks (water, empty squares) the position may take a while — walk a bit near walls, corners, stairs.
+Пауза, когда игра не в фокусе (экономия CPU) ||| Pause when the game isn't focused (saves CPU)
+Авто-отметка «Собрано» ||| Auto-mark “Collected”
+Отмечать метку как «Собрано», когда я нажимаю клавишу взаимодействия рядом с ней (нужно отслеживание позиции) ||| Mark a marker “Collected” when I press the interact key next to it (needs position tracking)
+Клавиша взаимодействия ||| Interact key
+Радиус ||| Radius
+Что отмечать ||| What to mark
+Только сундуки ||| Chests only
+Всё собираемое (сундуки, материалы для чтения, пузыри памяти…) ||| All collectibles (chests, readables, memory bubbles…)
+Все видимые метки ||| All visible markers
+Звук при отметке ||| Sound on mark
+Отмечать и без клавиши, если пройти вплотную (≈ ||| Also mark without a key when walking right next to it (≈
+px) — может ошибаться ||| px) — may be wrong
+Когда отмечать ||| When to mark
+Сразу по нажатию клавиши ||| Right on key press
+Ждать окно наград (эксперимент) ||| Wait for the reward window (experimental)
+После нажатия ||| After pressing
+рядом с сундуком программа ||| next to a chest the program waits
+с следит за областью экрана, где появляется список полученных предметов. Отметка ставится, только если область заметно изменилась (а не вся картинка, как при повороте камеры). ||| s and watches the screen area where the received items list appears. The mark is set only if that area changes noticeably (not the whole picture, as when turning the camera).
+Область, % экрана: слева, сверху, справа, снизу ||| Area, % of screen: left, top, right, bottom
+Показать ||| Show
+Ждать, секунд ||| Wait, seconds
+с ||| s
+Отмечаются только видимые типы меток на текущем этаже. Ошибочную отметку отменяет ||| Only visible marker types on the current floor are marked. A wrong mark is undone with
+Чтение клавиши взаимодействия доступно только в Windows. ||| Reading the interact key is available on Windows only.
+Радар у мини-карты ||| Minimap radar
+Маленькое прозрачное окно рядом с мини-картой: направление на ближайшие сундуки и примерное расстояние (в радиусах мини-карты — метры игра не показывает). Клики проходят сквозь него. Нужно отслеживание позиции. ||| A small transparent window next to the minimap: direction to the nearest chests and approximate distance (in minimap radii — the game shows no meters). Clicks pass through it. Needs position tracking.
+Показывать радар ||| Show radar
+Размер ||| Size
+Сколько ближайших ||| How many nearest
+Что показывать ||| What to show
+Сдвиг по горизонтали ||| Horizontal offset
+Сдвиг по вертикали ||| Vertical offset
+Маршрут ||| Route
+Показывать маршрут по несобранным меткам этажа ||| Show a route through uncollected markers on the floor
+По каким меткам ||| Which markers
+Всё видимое собираемое ||| All visible collectibles
+Маршрут строится от позиции персонажа (при отслеживании) или от центра карты и пересчитывается после каждой отметки. Отложенные метки в маршрут не входят. ||| The route starts at your character (with tracking) or at the map center and is recalculated after each mark. Postponed markers are not included.
+Только когда игра активна ||| Only when the game is active
+Данные карты ||| Map data
+Новые локации и метки появляются сами — в «Навигации» они помечены ||| New locations and markers appear by themselves — in “Navigation” they're labeled
+Проверить обновления сейчас ||| Check for updates now
+Прогресс ||| Progress
+Экспорт прогресса ||| Export progress
+Импорт прогресса ||| Import progress
+Перенести прогресс с сайта… ||| Transfer progress from the website…
+Отправить прогресс на сайт… ||| Send progress to the website…
+Прогресс исследования, CSV и резервные копии… ||| Exploration progress, CSV and backups…
+Папка с данными ||| Data folder
+Сбросить весь прогресс ||| Reset all progress
+Недавно добавлены: ||| Recently added:
+Перезапустить от администратора ||| Restart as administrator
+карта сундуков Honkai: Star Rail поверх игры ||| Honkai: Star Rail chest map on top of the game
+Автор: ||| Author:
+Неофициальная программа, не связана с HoYoverse. Не читает память игры и ничего в неё не внедряет — только смотрит на изображение экрана (если включено отслеживание позиции). ||| Unofficial program, not affiliated with HoYoverse. It doesn't read game memory or inject anything — it only looks at the screen image (when position tracking is on).
+Благодарности ||| Credits
+• Метки, карты и фото игроков: ||| • Markers, maps and player photos:
+• 2D-уровни, сны и особые помещения: ||| • 2D levels, dreams and special rooms:
+интерактивная карта HoYoLAB ||| HoYoLAB interactive map
+• Названия — официальные, как в игре ||| • Names are official, as in the game
+Метки и новые локации обновляются сами. Новую версию программы установите поверх старой — прогресс и настройки сохранятся. ||| Markers and new locations update by themselves. Install a new program version over the old one — progress and settings are kept.
+Запуск и удаление ||| Startup & uninstall
+Показывать лаунчер при запуске программы ||| Show the launcher on program start
+В лаунчере — запуск игры вместе с оверлеем, загрузка карт для работы без интернета и удаление программы. Его можно открыть и из меню значка в трее. ||| The launcher starts the game together with the overlay, downloads maps for offline use and uninstalls the program. You can also open it from the tray icon menu.
+Краткая справка ||| Quick help
+Открыть лаунчер ||| Open launcher
+Запись диагностики: 6 секунд, играйте как обычно… ||| Recording diagnostics: 6 seconds, play as usual…
+Запись… ||| Recording…
+Диагностика сохранена — папка открыта. Её можно заархивировать и отправить автору. ||| Diagnostics saved — the folder is open. You can zip it and send it to the author.
+Выученные масштабы сброшены — используется таблица по скриншотам игроков ||| Learned scales reset — the table from player screenshots is used
+Слишком маленькая область ||| Area too small
+Обновление… ||| Updating…
+Данные обновлены ||| Data updated
+— всё актуально ||| — everything is up to date
+Не удалось обновить: ||| Could not update:
+Отметок нет ||| No marks
+Сбросить прогресс ||| Reset progress
+Удалить все отметки ( ||| Delete all marks (
+)? Рекомендуется сначала сделать экспорт. ||| )? It's recommended to export first.
+Удалить всё ||| Delete all
+Прогресс сброшен ||| Progress reset
+Область окна награды ||| Reward window area
+Рамка должна охватывать место, где после открытия сундука появляется список полученных предметов (в HSR — слева посередине). ||| The frame should cover the place where the received items list appears after opening a chest (in HSR — middle left).
+Не удалось получить снимок экрана. ||| Could not take a screenshot.
+Снимок сделан без трекинга — включите трекинг, чтобы увидеть кадр игры. ||| The screenshot was taken without tracking — turn tracking on to see the game frame.
+Сохранено: ||| Saved:
+отметок ||| marks
+, моих меток ||| , my markers
+В файле не найдено подходящих отметок ||| No suitable marks found in the file
+Все отметки из файла уже есть ||| All marks from the file are already here
+отметок, новых — ||| marks, new —
+. Добавить их к текущим? ||| . Add them to the current ones?
+В файле ||| The file has
+Импортировано: ||| Imported:
+Добавлено: моих меток ||| Added: my markers
+, отложенных ||| , postponed
+, заметок ||| , notes
+Отметок в аккаунте не найдено. ||| No marks found in the account.
+Сначала войдите в аккаунт на сайте. ||| Sign in to your account on the website first.
+Готово: ||| Done:
+отметок сохранено в файл hsr-found.json. Импортируйте его в оверлее. ||| marks saved to hsr-found.json. Import it in the overlay.
+Ошибка: ||| Error:
+Отправка ||| Sending
+Откройте карту star-rail-map.appsample.com и войдите в аккаунт. ||| Open the star-rail-map.appsample.com map and sign in.
+Отметить на сайте ||| Mark on the website
+меток как найденные? ||| markers as found?
+Готово! Отправлено ||| Done! Sent
+. Обновите страницу. ||| . Reload the page.
+Перенос прогресса с сайта (эксперимент) ||| Transfer progress from the website (experimental)
+Если вы отмечали сундуки на ||| If you marked chests on
+под своим аккаунтом: ||| under your account:
+Откройте сайт в своём браузере и войдите в аккаунт. ||| Open the website in your browser and sign in.
+Нажмите ||| Press
+→ вкладка ||| → tab
+, вставьте скопированный скрипт и нажмите ||| , paste the copied script and press
+(Chrome может попросить сначала ввести ||| (Chrome may ask you to type
+Скачается файл ||| A file will download:
+— импортируйте его кнопкой ниже. ||| — import it with the button below.
+Скрипт только читает ваш список собранных меток и сохраняет его в файл. ||| The script only reads your list of collected markers and saves it to a file.
+Скопировать скрипт ||| Copy script
+Вставить список из буфера ||| Paste list from clipboard
+Импорт файла… ||| Import file…
+Скрипт скопирован ||| Script copied
+В буфере обмена ||| The clipboard has
+Нет отметок для отправки ||| No marks to send
+Отправить прогресс на сайт (эксперимент) ||| Send progress to the website (experimental)
+Скрипт отметит на сайте ваши ||| The script will mark your
+собранных меток через функцию самого сайта. ||| collected markers on the website using the site's own function.
+Откройте ||| Open
+в браузере и войдите в аккаунт. ||| in a browser and sign in.
+→ вставьте скрипт → ||| → paste the script →
+. Отправка идёт ~4 метки в секунду. ||| . Sending goes at ~4 markers per second.
+HSR Chest Overlay — коротко ||| HSR Chest Overlay — in short
+Клик по метке ||| Click a marker
+— карточка: фото игроков (где лежит сундук), советы, кнопки «✓ Собрано», «⏸ Отложить», заметка. ||| — card: player photos (where the chest is), tips, “✓ Collected” and “⏸ Postpone” buttons, a note.
+по метке — сразу отметить/снять, по пустому месту — ||| a marker — mark/unmark right away; an empty spot —
+своя метка ||| a custom marker
+Кнопка ||| The
+фильтра ||| filter
+— быстрые наборы («Сундуки», «Собираемое»…), виды сундуков (обычные / ценные / роскошные), «только несобранное» и поиск по названию. ||| button — quick presets (“Chests”, “Collectibles”…), chest kinds (basic / bountiful / precious), “uncollected only” and name search.
+маршрута ||| route
+строит путь по несобранным сундукам этажа. Меню ||| button builds a path through the uncollected chests on the floor. The
+— прогресс исследования, радар у мини-карты, резервные копии, CSV. ||| menu — exploration progress, minimap radar, backups, CSV.
+— показать/скрыть оверлей, ||| — show/hide the overlay,
+— клики сквозь окно (мышь управляет игрой). ||| — click-through (the mouse controls the game).
+— отметить ближайшую метку к персонажу (при отслеживании позиции) или к прицелу в центре карты. ||| — mark the marker nearest to your character (with position tracking) or to the crosshair in the map center.
+— отменить последнюю отметку. ||| — undo the last mark.
+— компактный режим. ||| — compact mode.
+2D-уровни, сны и особые помещения ||| 2D levels, dreams and special rooms
+— их входы на карте обведены пунктирным кольцом, цифра — сколько предметов внутри ещё не собрано. Клик по входу → «Перейти к карте», назад — кнопкой ‹ вверху или ||| — their entrances are circled with a dashed ring; the number is how many items inside are still uncollected. Click an entrance → “Go to map”; go back with the ‹ button at the top or
+(кнопка ◎): программа видит мини-карту, показывает персонажа на карте и сама отмечает метку, когда вы жмёте ||| (◎ button): the program sees the minimap, shows your character on the map and marks a marker by itself when you press
+рядом с ней. ||| next to it.
+⚙ → Вид ||| ⚙ → Look
+— темы оформления, цвета и масштаб интерфейса. Новые локации с сайта появляются сами и помечаются «новое». ||| — themes, colors and interface scale. New locations from the website appear by themselves and are labeled “new”.
+Игра должна быть в режиме «Оконный» или «Без рамки». Если горячие клавиши/авто-отметка не срабатывают в игре — запустите программу от имени администратора. ||| The game must be in “Windowed” or “Borderless” mode. If hotkeys/auto-mark don't work in the game, run the program as administrator.
+Автор программы: ||| Author:
+версия ||| version
+Понятно ||| Got it
+— открыть уровень, рядом с которым вы стоите. ||| — open the level you're standing next to.
+Фильтры и поиск ||| Filters & search
+Маршрут по сундукам ||| Chest route
+Резервные копии и CSV ||| Backups & CSV
+Выйти из компактного режима ||| Leave compact mode
+Новое в 1.4: на карте появились входы в 2D-уровни и сны — нажмите на вход, чтобы открыть его карту ||| New in 1.4: entrances to 2D levels and dreams are on the map — click an entrance to open its map
+Список ||| List
+Ошибка запуска интерфейса: ||| Interface startup error:
+HSR Chest Overlay · автор: z1kzak ||| HSR Chest Overlay · by z1kzak
+Выбрать локацию (Ctrl+F) ||| Choose location (Ctrl+F)
+Отслеживание позиции по мини-карте (Ctrl+Shift+T) ||| Minimap position tracking (Ctrl+Shift+T)
+Карта следует за персонажем (Ctrl+Shift+L) ||| Map follows your character (Ctrl+Shift+L)
+Маршрут по несобранным сундукам ||| Route through uncollected chests
+Фильтр и поиск ||| Filter & search
+Ещё: прогресс исследования, радар, резервные копии ||| More: exploration progress, radar, backups
+Клики сквозь окно — мышь управляет игрой (Ctrl+Shift+X) ||| Click-through — the mouse controls the game (Ctrl+Shift+X)
+Скрыть оверлей (Ctrl+Shift+M) ||| Hide overlay (Ctrl+Shift+M)
+Закрыть программу ||| Quit the program
+Прогресс исследования этой локации — нажмите, чтобы открыть подробности ||| Exploration progress of this location — click for details
+Закрыть (Esc) ||| Close (Esc)
+Загрузка… ||| Loading…
+Клики сквозь окно · Ctrl+Shift+X — выключить ||| Click-through · Ctrl+Shift+X to turn off
+Звёздный экспресс ||| Astral Express
+Тёмно-синий с золотом ||| Dark blue with gold
+Станция «Герта» ||| Herta Space Station
+Фиолетовый и голубой ||| Purple and blue
+Ярило-VI ||| Jarilo-VI
+Лёд и сталь Белобога ||| Ice and steel of Belobog
+Лофу Сяньчжоу ||| The Xianzhou Luofu
+Нефрит и золото ||| Jade and gold
+Пенакония ||| Penacony
+Розовый неон мира грёз ||| Pink neon of the Dreamscape
+Амфореус ||| Amphoreus
+Светлая: мрамор и бронза ||| Light: marble and bronze
+Двумерния ||| Planarcadia
+Неон: голубой и пурпурный ||| Neon: cyan and magenta
+Высокий контраст ||| High contrast
+Чёрный и ярко-жёлтый ||| Black and bright yellow
+Ошибка модуля распознавания: ||| Recognition module error:
+Поиск локации остановлен ||| Location search stopped
+Нет доступа к захвату экрана: ||| No access to screen capture:
+Захват экрана остановлен системой ||| Screen capture was stopped by the system
+Область мини-карты вне кадра — перенастройте калибровку ||| The minimap area is outside the frame — recalibrate
+Трекинг не запущен ||| Tracking not running
+Карта ещё загружается ||| The map is still loading
+Мини-карта не настроена ||| Minimap not set up
+рядом ||| nearby
+край мини-карты ||| minimap edge
+С ||| N
+нет позиции ||| no position
+на мини-карте ||| on the minimap
+мини-карты ||| minimap
+Калибровка мини-карты ||| Minimap calibration
+Совместите ||| Align the
+бирюзовый круг ||| teal circle
+с круглой мини-картой игры (левый верхний угол). Край круга — по краю карты, центр — на стрелке игрока. ||| with the round game minimap (top-left corner). The circle edge goes along the map edge, the center on the player arrow.
+Перетаскивайте круг мышью · за кольцо или ||| Drag the circle with the mouse · by the ring or
+колесо мыши ||| mouse wheel
+— размер ||| — size
+— сдвиг (с ||| — move (with
+— быстрее) ||| — faster)
+— сохранить ||| — save
+— отмена ||| — cancel
+По умолчанию ||| Default
+Отмена (Esc) ||| Cancel (Esc)
+Сохранить (Enter) ||| Save (Enter)
+Круг мини-карты найден автоматически — проверьте, что он совпадает с краем карты, и нажмите Enter. ||| The minimap circle was found automatically — check that it matches the map edge and press Enter.
+Автоматически найти мини-карту не удалось — совместите круг вручную. ||| Couldn't find the minimap automatically — align the circle manually.
+Не удалось сделать снимок экрана. Можно указать круг вслепую или закрыть окно (Esc) и повторить. ||| Could not take a screenshot. You can place the circle blindly or close the window (Esc) and retry.
+Центр: ||| Center:
+радиус: ||| radius:
+px (экран ||| px (screen

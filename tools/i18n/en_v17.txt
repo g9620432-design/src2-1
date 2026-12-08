@@ -1,0 +1,112 @@
+Подсказки у мини-карты вкл/выкл ||| Minimap hints on/off
+не отмечено: {n} ||| not marked: {n}
+сундуков: {n} ||| chests: {n}
+всё собрано ||| all collected
+✓ всё собрано ||| ✓ all collected
+этаж выше ||| floor above
+этаж ниже ||| floor below
+старт ||| start
+от пространственного якоря (отмечен «старт») — телепортируйтесь к нему ||| from a Space Anchor (marked “start”) — teleport there
+↑ этажом выше ||| ↑ floor above
+↓ этажом ниже ||| ↓ floor below
+⇅ на другом этаже ||| ⇅ on another floor
+≈{n} м ||| ≈{n} m
+м ||| m
+фото и советы — игроки star-rail-map ||| photos & tips — star-rail-map players
+Вы прошли мимо сундука ||| You walked past a chest
+Прошли мимо: {name} — его можно ещё забрать ||| Walked past: {name} — you can still grab it
+✓ Уже собран ||| ✓ Already collected
+Внутри уровня ||| Inside a level
+Мини-карта скрыта ||| Minimap hidden
+Ошибка ||| Error
+откройте оверлей ||| open the overlay
+Вижу ||| Tracking
+Потеряла ||| Lost
+пройдите немного ||| walk a little
+ищу снова… ||| searching again…
+Ищу локацию… ||| Finding location…
+Ищу… ||| Searching…
+маршрут ||| route
+Дочистить локацию: осталось {n} ||| Finish the location: {n} left
+Подсказки у мини-карты включены ||| Minimap hints on
+Подсказки у мини-карты включены — появятся при включённом отслеживании позиции ||| Minimap hints on — they appear when position tracking is on
+Подсказки у мини-карты выключены ||| Minimap hints off
+Осталось {n} {w} — включён режим «Дочистить локацию» ||| {n} {w} left — “Finish the location” mode is on
+Дочистить локацию ||| Finish the location
+«Дочистить локацию» ||| “Finish the location”
+Маршрут ведёт только по ним ||| The route goes only through them
+Построить маршрут по ним ||| Build a route through them
+Скрыть ||| Hide
+Показать на карте ||| Show on map
+Локация зачищена! ||| Location cleared!
+Дальше: «{name}» — осталось {n} ||| Next: “{name}” — {n} left
+Все сундуки этого мира собраны! ||| All chests in this world are collected!
+«{name}»: все сундуки собраны! 🎉 ||| “{name}”: all chests collected! 🎉
+Дальше: {name} ({n}) ||| Next: {name} ({n})
+Сундук на другом этаже: {fl} — нажмите, чтобы перейти ||| Chest on another floor: {fl} — click to go there
+Статистика ||| Statistics
+всего предметов: {n} ||| all items: {n}
+за 7 дней ||| last 7 days
+за всё время ||| all time
+из {n} ||| of {n}
+2 недели назад ||| 2 weeks ago
+Сундуки по дням, последние 2 недели ||| Chests per day, last 2 weeks
+Зачищено локаций ||| Locations cleared
+все сундуки собраны ||| all chests collected
+Лучший день: {n} {w} ({d}) ||| Best day: {n} {w} ({d})
+Отметки из импорта и переноса с сайта ({n}) входят только в «за всё время». ||| Marks from import and site transfer ({n}) count only toward “all time”.
+Мини-карта и маршрут ||| Minimap & route
+⚙ → Мини-карта и маршрут ||| ⚙ → Minimap & route
+Собранные метки ||| Collected markers
+Тусклые, с галочкой ||| Dimmed, with a check
+Скрывать ||| Hide
+Контрастная обводка значков (лучше видно на светлых картах) ||| High-contrast icon outline (easier to see on light maps)
+Сундуки других этажей — полупрозрачные значки со стрелкой ↑ / ↓ ||| Chests on other floors — translucent icons with ↑ / ↓
+Подсказки у мини-карты ||| Minimap hints
+Прозрачное окно поверх мини-карты игры: сундуки прямо на мини-карте, стрелка и расстояние до ближайшего, индикатор отслеживания, карточка с фото при приближении. Клики проходят сквозь него, в запись экрана оно не попадает. Нужно отслеживание позиции. ||| A transparent window over the game minimap: chests right on the minimap, an arrow and distance to the nearest one, a tracking indicator and a photo card when you get close. Clicks pass through it and it doesn't appear in screen recordings. Requires position tracking.
+Показывать подсказки у мини-карты ||| Show minimap hints
+Сундуки прямо на мини-карте игры (в настоящем масштабе) ||| Chests right on the game minimap (true scale)
+Стрелка и расстояние до ближайшего (и подсказка «этажом выше / ниже») ||| Arrow and distance to the nearest (plus “floor above / below” hint)
+Индикатор отслеживания: «вижу / ищу / потеряла» ||| Tracking indicator: “tracking / searching / lost”
+Карточка с фото и советом, когда подходите к сундуку ||| Photo and tip card when you approach a chest
+Показывать карточку ближе, чем ||| Show the card closer than
+Напоминать, если прошли мимо несобранного сундука ||| Remind me if I walk past an uncollected chest
+Радиус мини-карты игры, примерно ||| Game minimap radius, approx.
+Метры — примерная оценка: игра не сообщает расстояние. Если кажется, что «≈20 м» на деле ближе или дальше — подстройте радиус. ||| Meters are an estimate: the game doesn't report distance. If “≈20 m” feels closer or farther in practice, adjust the radius.
+Размер подписей ||| Label size
+Когда в локации осталось мало сундуков — крупные пульсирующие метки, список с расстояниями и маршрут только по ним ||| When only a few chests are left in a location — large pulsing markers, a list with distances and a route through just them
+Включать, когда осталось не больше ||| Turn on when no more than this are left
+Когда собран последний сундук локации — небольшой праздник и подсказка, какую локацию этого мира проще всего дочистить следующей. ||| When the last chest of a location is collected — a small celebration and a hint which location of this world is easiest to finish next.
+Радар ||| Radar
+Дополнительный круг справа от мини-карты: направление на ближайшие сундуки и дальность в радиусах мини-карты (ближние разнесены, дальние прижаты к краю). ||| An extra circle to the right of the minimap: direction to the nearest chests and distance in minimap radii (near ones spread out, far ones pinned to the edge).
+Начало маршрута ||| Route start
+От персонажа или якоря ||| From character or anchor
+Всегда от якоря ||| Always from an anchor
+От персонажа или центра ||| From character or map center
+«От персонажа или якоря»: при отслеживании маршрут идёт от вашей позиции, без него — от лучшего пространственного якоря этажа (с него путь по всем сундукам самый короткий): телепортируйтесь к нему и идите по номерам. Маршрут пересчитывается после каждой отметки, отложенные метки в него не входят. ||| “From character or anchor”: with tracking the route starts at your position, without it — at the floor's best Space Anchor (the one giving the shortest path through all chests): teleport there and follow the numbers. The route is recalculated after every mark; postponed markers are not included.
+В этой версии Windows значки поверх мини-карты помешали бы отслеживанию, поэтому они не рисуются — стрелка, статус и карточка показываются справа от мини-карты. Значки на мини-карте работают в Windows 10 (версия 2004 и новее) и Windows 11. ||| On this Windows version icons over the minimap would interfere with tracking, so they aren't drawn — the arrow, status and card are shown to the right of the minimap. Icons on the minimap work on Windows 10 (version 2004 or newer) and Windows 11.
+(при отслеживании позиции): сундуки прямо на мини-карте игры, стрелка и примерное расстояние до ближайшего, «этажом выше / ниже», индикатор «вижу / ищу / потеряла», карточка с фото, когда подходите к сундуку, и напоминание, если прошли мимо. Настройки — ||| (with position tracking): chests right on the game minimap, an arrow and approximate distance to the nearest one, “floor above / below”, a “tracking / searching / lost” indicator, a photo card when you approach a chest and a reminder if you walk past one. Settings —
+Когда в локации остаётся 1–3 сундука, включается режим ||| When 1–3 chests are left in a location, the mode
+: крупные метки и список с расстояниями. Статистика (сегодня, неделя, зачищенные локации) — в «Прогрессе исследования». ||| turns on: large markers and a list with distances. Statistics (today, week, cleared locations) are in “Exploration progress”.
+Новое в 1.7: сундуки прямо на мини-карте игры, стрелка с расстоянием, карточка с фото при приближении, режим «Дочистить локацию» и статистика ||| New in 1.7: chests right on the game minimap, an arrow with distance, a photo card on approach, “Finish the location” mode and statistics
+Настроить ||| Set up
+Сундуки прямо на мини-карте игры. ||| Chests right on the game minimap.
+При отслеживании позиции значки сундуков рисуются поверх мини-карты в настоящем масштабе. ||| With position tracking, chest icons are drawn over the minimap at true scale.
+Стрелка и расстояние. ||| Arrow and distance.
+Рядом с мини-картой — стрелка на ближайший сундук, примерное расстояние в метрах и подсказка «этажом выше / ниже». ||| Next to the minimap — an arrow to the nearest chest, approximate distance in meters and a “floor above / below” hint.
+Карточка при приближении. ||| Card on approach.
+Подходите к сундуку — появляется фото места и совет от игроков. ||| Walk up to a chest and a photo of the spot with a players' tip appears.
+«Вы прошли мимо сундука». ||| “You walked past a chest”.
+Если были рядом с несобранным сундуком и ушли, программа напомнит. ||| If you were next to an uncollected chest and left, the app reminds you.
+Режим «Дочистить локацию». ||| “Finish the location” mode.
+Когда осталось 1–3 сундука — крупные пульсирующие метки, список с расстояниями и маршрут только по ним. ||| When 1–3 chests are left — large pulsing markers, a list with distances and a route through just them.
+Маршрут от телепорта. ||| Route from a teleport.
+Без отслеживания маршрут начинается от лучшего пространственного якоря — телепортируйтесь и идите по номерам. ||| Without tracking the route starts at the best Space Anchor — teleport and follow the numbers.
+Этажи понятнее. ||| Clearer floors.
+На кнопках этажей — сколько сундуков осталось и стрелки ↑ / ↓, сундуки других этажей видны полупрозрачными. ||| Floor buttons show how many chests are left and ↑ / ↓ arrows; chests on other floors are shown translucent.
+Индикатор отслеживания. ||| Tracking indicator.
+«Вижу / ищу / потеряла» — сразу видно, следит ли программа за мини-картой. ||| “Tracking / searching / lost” — you can see at a glance whether the app follows the minimap.
+Статистика. ||| Statistics.
+Сколько собрано сегодня и за неделю, график по дням и зачищенные локации — в «Прогрессе исследования». ||| How much you collected today and this week, a per-day chart and cleared locations — in “Exploration progress”.
+Собранные метки и обводка. ||| Collected markers and outline.
+Собранное можно показывать тусклым или скрывать, а значки — с контрастной обводкой для светлых карт. ||| Collected items can be dimmed or hidden, and icons can get a high-contrast outline for light maps.

@@ -1,0 +1,43 @@
+{
+  "shops": [
+    {
+      "name": "FunPay",
+      "url": "https://funpay.com/users/8419006/",
+      "price": {
+        "ru": "от 99 ₽",
+        "en": "from 99 RUB"
+      },
+      "plans": [
+        {
+          "days": 7,
+          "price": {
+            "ru": "99 ₽",
+            "en": "99 RUB"
+          }
+        },
+        {
+          "days": 14,
+          "price": {
+            "ru": "149 ₽",
+            "en": "149 RUB"
+          }
+        },
+        {
+          "days": 30,
+          "price": {
+            "ru": "199 ₽",
+            "en": "199 RUB"
+          }
+        },
+        {
+          "days": 0,
+          "price": {
+            "ru": "300 ₽",
+            "en": "300 RUB"
+          },
+          "url": "https://funpay.com/lots/offer?id=81236897"
+        }
+      ]
+    }
+  ]
+}

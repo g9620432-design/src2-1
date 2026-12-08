@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' app: data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+<title>HSR HUD</title>
+<link rel="stylesheet" href="hud.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="col">
+  <div id="st" class="pill hidden"><i></i><span></span></div>
+  <div id="nav" class="box hidden"><div class="ar"><svg viewBox="0 0 24 24"><path d="M3 12h13M11 6l6 6-6 6" /></svg></div><div class="tx"><b class="d"></b><span class="fl"></span><small class="t"></small></div></div>
+  <canvas id="radar" class="hidden"></canvas>
+  <div id="msg" class="box hidden"></div>
+  <div id="clean" class="box hidden"></div>
+  <div id="card" class="box hidden"></div>
+</div>
+<script src="i18n.js"></script>
+<script src="i18n-en.js"></script>
+<script src="hud.js"></script>
+</body>
+</html>

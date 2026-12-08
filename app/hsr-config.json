@@ -1,0 +1,9 @@
+{
+  "repo": "g9620432-design/HSR-CHESTOVERLAY",
+  "mirrors": [
+    "https://{owner}.github.io/{name}/",
+    "https://cdn.jsdelivr.net/gh/{repo}@pack/",
+    "https://raw.githubusercontent.com/{repo}/pack/"
+  ],
+  "checkHours": 6
+}

@@ -1,0 +1,5 @@
+{
+  "name": "hsr-overlay-video",
+  "private": true,
+  "description": "Видео-инструкция HSR Chest Overlay (Remotion). Сборка: remotion render src/index.ts Guide out/guide.mp4"
+}

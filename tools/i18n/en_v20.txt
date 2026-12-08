@@ -1,0 +1,179 @@
+# 2.0: прыжки, прокачка, «Сегодня», обучение, отчёт, онлайн-проверка ключа, звук и время маршрута
+Событийный прыжок: персонаж ||| Character Event Warp
+Событийный прыжок: световой конус ||| Light Cone Event Warp
+Коллаборация: персонаж ||| Collab Warp: Character
+Коллаборация: световой конус ||| Collab Warp: Light Cone
+Стандартный прыжок ||| Stellar Warp
+Прыжок новичка ||| Departure Warp
+Ссылка не найдена. Откройте игру → «Прыжки» → «История», дождитесь загрузки и снова нажмите «Обновить». Если игра стоит в необычной папке — укажите её в «Настройках». ||| Link not found. Open the game → “Warp” → “History”, wait until it loads and press “Update” again. If the game is installed in an unusual folder, set it in “Settings”.
+Ссылка устарела (она действует сутки). Откройте в игре «Историю прыжков» ещё раз и нажмите «Обновить». ||| The link has expired (it is valid for 24 hours). Open “Warp history” in the game again and press “Update”.
+Ссылка не подходит — откройте «Историю прыжков» в игре ещё раз. ||| This link doesn't work — open “Warp history” in the game again.
+Это не ссылка на историю прыжков. Скопируйте её целиком. ||| This is not a warp history link. Copy the whole link.
+Нет связи с сервером HoYoverse. Проверьте интернет. ||| Can't reach the HoYoverse server. Check your internet connection.
+Сервер HoYoverse не ответил — попробуйте чуть позже. ||| The HoYoverse server didn't respond — try again a bit later.
+Не получилось прочитать файл — нужен файл UIGF или SRGF (.json). ||| Couldn't read the file — a UIGF or SRGF file (.json) is required.
+следующий 5★ — гарантированно ивентовый ||| next 5★ — guaranteed featured
+следующий 5★ — {f} ||| next 5★ — {f}
+проигрыш {f} ||| lost {f}
+по гаранту ||| guaranteed
+5★ здесь пока не выпадали ||| No 5★ here yet
+Последние прыжки ||| Recent warps
+всего {n} ||| total {n}
+до гарантированного 5★: {n} ||| to guaranteed 5★: {n}
+шанс уже повышен ||| soft pity reached
+в среднем ||| average
+История прыжков ||| Warp history
+{n} прыжков ||| {n} warps
+звёздного нефрита ||| Stellar Jade
+Гарант, 50/50 и все ваши 5★ — по каждому баннеру. ||| Pity, 50/50 and all your 5★ — for every banner.
+Загружаю… ||| Loading…
+Обновить из игры ||| Update from game
+Вставить ссылку ||| Paste link
+Загрузить файл ||| Load file
+Сохранить в файл ||| Save to file
+Ссылка на историю прыжков (https://…getGachaLog…) ||| Warp history link (https://…getGachaLog…)
+Откройте игру ||| Open the game
+меню «Прыжки» → кнопка «История» (подождите, пока список загрузится). ||| “Warp” menu → “History” button (wait until the list loads).
+Нажмите «Обновить из игры» ||| Press “Update from game”
+программа сама найдёт ссылку в кэше игры и скачает историю с сервера HoYoverse. ||| the app finds the link in the game cache and downloads the history from the HoYoverse server.
+Обновляйте иногда ||| Update now and then
+сервер хранит только последние 6 месяцев, а программа копит всю историю у себя. ||| the server keeps only the last 6 months, while the app keeps your whole history.
+Пароль и вход в аккаунт не нужны: ссылка из игры даёт доступ только к истории прыжков и действует сутки. ||| No password or login needed: the link from the game only gives access to your warp history and is valid for 24 hours.
+Гарант: 90 прыжков для персонажей и стандартного баннера, 80 — для световых конусов. «50/50» (у конусов — «75/25») — выпал ли на событийном баннере именно ивентовый 5★. ||| Pity: 90 warps for characters and the standard banner, 80 for light cones. “50/50” (“75/25” for light cones) — whether the event banner gave you the featured 5★.
+Готово! Новых прыжков: {n} ||| Done! New warps: {n}
+Готово! Новых прыжков нет ||| Done! No new warps
+Загружено прыжков: {n} ||| Warps loaded: {n}
+Сохранено — этот файл открывают и другие программы (формат UIGF) ||| Saved — other apps can open this file too (UIGF format)
+Талант ||| Talent
+Физический ||| Physical
+Огонь ||| Fire
+Лёд ||| Ice
+Электричество ||| Lightning
+Ветер ||| Wind
+Квант ||| Quantum
+Мнимость ||| Imaginary
+Первопроходец ||| Trailblazer
+Ничего не нужно — всё уже прокачано ||| Nothing needed — everything is already leveled
+Где взять ||| Where to get
+План прокачки ||| Build planner
+Добавьте персонажей — программа посчитает все материалы для возвышения и следов, и где их взять. ||| Add characters — the app will count all ascension and trace materials and show where to get them.
+Добавить персонажа ||| Add character
+следы ||| traces
+Изменить ||| Edit
+Убрать из плана ||| Remove from plan
+Всего нужно ||| Total needed
+Впишите, сколько у вас уже есть, — покажем, сколько осталось добыть. Наведите на материал, чтобы увидеть, где его взять. ||| Enter how many you already have — we'll show how many are left to farm. Hover over a material to see where to get it.
+План пока пуст. ||| The plan is empty.
+Опыт персонажа (книги) не считается — только материалы возвышения и следов. Данные: StarRailRes. ||| Character EXP (books) isn't counted — only ascension and trace materials. Data: StarRailRes.
+Поиск по имени ||| Search by name
+Сейчас → цель ||| Current → target
+Уровень (возвышение) ||| Level (ascension)
+до {n} ||| up to {n}
+Основные следы ||| Major traces
+{n} шт. ||| {n} pcs
+ещё открыть ||| still to unlock
+Бонусы характеристик ||| Stat bonuses
+Добавить в план ||| Add to plan
+Нужно для этого персонажа ||| Needed for this character
+Загружаю данные о материалах… ||| Loading material data…
+Не получилось скачать данные о материалах. Проверьте интернет и откройте раздел ещё раз. ||| Couldn't download material data. Check your internet connection and open this section again.
+Повторить ||| Retry
+Европа ||| Europe
+Америка ||| America
+Азия ||| Asia
+Ежедневная тренировка ||| Daily Training
+Потратить энергию освоения ||| Spend Trailblaze Power
+Отправить поручения ||| Dispatch Assignments
+Виртуальная вселенная — недельные очки ||| Simulated Universe — weekly points
+Отголоски войны (3 раза) ||| Echo of War (3 times)
+{d} д {h} ч ||| {d}d {h}h
+{h} ч {m} мин ||| {h}h {m}m
+{m} мин ||| {m} min
+Убрать ||| Remove
+Звёздный нефрит ||| Stellar Jade
+Кредиты ||| Credits
+Сегодня ||| Today
+Сервер ||| Server
+Новый день ||| New day
+Новая неделя ||| New week
+понедельник ||| Monday
+Энергия освоения ||| Trailblaze Power
+полная в {t} (через {l}) ||| full at {t} (in {l})
+энергия полная — потратьте! ||| power is full — spend it!
+впишите, сколько сейчас ||| enter the current amount
+Каждый день ||| Every day
+Каждую неделю ||| Every week
+Своё дело ||| Custom task
+каждый день ||| every day
+каждую неделю ||| every week
+своё ||| custom
+Промокоды ||| Promo codes
+скрыть использованные ||| hide used
+показать все ||| show all
+Скопировать ||| Copy
+Все промокоды уже активированы ||| All codes are already redeemed
+Новых промокодов пока нет ||| No new codes yet
+Скопировано ||| Copied
+Добро пожаловать! ||| Welcome!
+Коротко покажем, что где. Это займёт полминуты. ||| A quick look at what's where. It takes half a minute.
+Вставьте ключ с FunPay — откроются карта сундуков, отслеживание и разделы с персонажами. ||| Paste your key from FunPay — this unlocks the chest map, tracking and the character sections.
+Запускает игру вместе с оверлеем — картой сундуков поверх игры. «Только оверлей» — если игра уже открыта. ||| Launches the game together with the overlay — the chest map on top of the game. “Overlay only” — if the game is already running.
+Скачайте все карты заранее — тогда программа работает и без интернета. ||| Download all maps in advance — then the app works offline too.
+Карта сама едет за персонажем, а сундуки рисуются прямо на мини-карте игры. ||| The map follows your character, and chests are drawn right on the game's minimap.
+Прыжки ||| Warps
+История круток: сколько до гаранта, выиграли ли 50/50 и все ваши 5★. ||| Warp history: how far to pity, whether you won the 50/50, and all your 5★.
+Прокачка ||| Planner
+Сколько материалов нужно на персонажа — и где их взять. ||| How many materials a character needs — and where to get them.
+Сколько до нового дня и недели, когда восполнится энергия, ежедневные дела и свежие промокоды. ||| Time until the daily and weekly reset, when your Trailblaze Power refills, daily tasks and fresh promo codes.
+Язык, светлая тема, папка игры. Горячие клавиши — в шестерёнке оверлея. ||| Language, light theme, game folder. Hotkeys are in the overlay's gear menu.
+Готово! ||| Done!
+Приятной игры. Обучение можно открыть снова: «О программе» → «Показать обучение». ||| Have fun! You can open this tour again: “About” → “Show tour”.
+Пропустить ||| Skip
+Далее ||| Next
+Начать ||| Start
+Сообщить о проблеме ||| Report a problem
+Программа сохранит отчёт на рабочий стол — отправьте этот файл автору, например в чат FunPay. Ключа и паролей в нём нет. ||| The app will save a report to your desktop — send this file to the author, e.g. in the FunPay chat. It contains no key or passwords.
+Что случилось? Например: «карта не едет за персонажем в Пенаконии» ||| What happened? For example: “the map doesn't follow my character in Penacony”
+Сохранить отчёт ||| Save report
+Отчёт сохранён на рабочем столе — отправьте файл автору ||| Report saved to your desktop — send the file to the author
+Не получилось сохранить отчёт ||| Couldn't save the report
+Показать обучение ||| Show tour
+Этот ключ уже активирован на другом компьютере ({n} из {n}). Один ключ — для одного-двух своих компьютеров. Если вы сменили компьютер — напишите продавцу, он сбросит привязку. ||| This key is already activated on another computer ({n} of {n}). One key is for one or two of your own computers. If you changed your computer, message the seller and they will reset the binding.
+Не удалось проверить ключ через интернет. Подключитесь к интернету и нажмите «Проверить снова». ||| Couldn't verify the key online. Connect to the internet and press “Check again”.
+Ключ уже активирован на другом компьютере — если это ваш новый компьютер, напишите продавцу. ||| The key is already activated on another computer — if this is your new computer, message the seller.
+Ключ давно не проверялся через интернет — подключитесь к интернету. ||| The key hasn't been verified online for a long time — connect to the internet.
+Проверить снова ||| Check again
+Ключ работает, но ещё не подтверждён через интернет — программа проверит его сама, когда появится связь. ||| The key works but hasn't been confirmed online yet — the app will check it automatically once you're online.
+Готово! Ключ подтверждён ||| Done! Key confirmed
+Пока не получилось — проверьте интернет ||| Not yet — check your internet connection
+Готово! Программа обновлена до версии {v} ||| Done! The app has been updated to version {v}
+· реликвий в инвентаре: {n} ||| · relics in inventory: {n}
+Устанавливаем… ||| Installing…
+Скачиваем… {p}% ||| Downloading… {p}%
+Файл обновления повреждён — попробуйте ещё раз ||| The update file is corrupted — please try again
+Устанавливаем… программа перезапустится сама ||| Installing… the app will restart by itself
+· автор ||| · by
+Прыжки. ||| Warps.
+История круток прямо из игры: сколько осталось до гаранта, выиграли ли 50/50, все ваши 5★ и средняя удача. Сохраняется вся история, а не только последние полгода. ||| Warp history straight from the game: how far to pity, whether you won the 50/50, all your 5★ and your average luck. The whole history is kept, not just the last six months.
+Прокачка. ||| Planner.
+Выберите персонажа и цель — программа посчитает все материалы для возвышения и следов и подскажет, где их добыть. Можно вписать, сколько уже есть. ||| Pick a character and a target — the app counts all ascension and trace materials and tells you where to farm them. You can enter how many you already have.
+«Сегодня» на главной. ||| “Today” on the home page.
+Сколько до нового дня и недели, когда восполнится энергия освоения, ежедневные дела и свежие промокоды — активируются в один клик. ||| Time until the daily and weekly reset, when Trailblaze Power refills, daily tasks and fresh promo codes — redeemed in one click.
+Звук рядом с сундуком. ||| Sound near a chest.
+Тихий сигнал, когда подходите к несобранному сундуку, и примерное время прохождения маршрута. ||| A soft chime when you approach an uncollected chest, plus an estimated route time.
+Обновление в один клик. ||| One-click update.
+Новая версия скачивается и ставится сама, программа перезапускается — ничего не нужно делать вручную. ||| The new version downloads and installs itself, and the app restarts — nothing to do by hand.
+Обучение и «Сообщить о проблеме». ||| Tour and “Report a problem”.
+Короткий тур по программе при первом запуске, а отчёт о проблеме сохраняется на рабочий стол — его можно отправить автору. ||| A short tour on first launch, and a problem report saved to your desktop that you can send to the author.
+(MIT) · Профили — Enka.Network · Материалы прокачки — StarRailRes (AGPL-3.0) · Промокоды — hoyo-codes.seria.moe · Honkai: Star Rail © HoYoverse. Программа не связана с HoYoverse. ||| (MIT) · Profiles — Enka.Network · Planner materials — StarRailRes (AGPL-3.0) · Promo codes — hoyo-codes.seria.moe · Honkai: Star Rail © HoYoverse. This app is not affiliated with HoYoverse.
+Маршрут: {n} {w} {from} ||| Route: {n} {w} {from}
+Что показывать на мини-карте ||| What to show on the minimap
+Карточка и звук ближе, чем ||| Card and sound closer than
+≈{n} мин ||| ≈{n} min
+от центра карты ||| from the map center
+от вашей позиции ||| from your position
+Тихий звук, когда подходите к несобранному сундуку ||| Soft sound when you approach an uncollected chest
+Всё собрано 🎉 ||| All collected 🎉
+в {t} ||| at {t}
+{n} прыжок ||| {n} warp
+{n} прыжка ||| {n} warps

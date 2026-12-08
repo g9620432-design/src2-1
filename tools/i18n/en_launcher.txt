@@ -1,0 +1,207 @@
+Закрыть ||| Close
+Свернуть ||| Minimize
+Собрано сундуков ||| Chests collected
+Светлое оформление ||| Light theme
+Карты ||| Maps
+Персонажи ||| Characters
+Реликвии ||| Relics
+Калькулятор урона ||| Damage calculator
+Мета и команды ||| Meta & teams
+Отслеживание ||| Tracking
+Настройки ||| Settings
+О программе ||| About
+Главная ||| Home
+Калькулятор ||| Calculator
+Мета ||| Meta
+Программа ||| App
+Сундуки ||| Chests
+автор ||| by
+Готов к запуску ||| Ready to launch
+Карта всех сундуков, головоломок и коллекционных предметов Honkai: Star Rail прямо поверх игры. Отмечайте найденное — а карта сама следует за персонажем. ||| A map of every chest, puzzle and collectible in Honkai: Star Rail right on top of the game. Mark what you find — the map follows your character by itself.
+Играть ||| Play
+игра + оверлей ||| game + overlay
+Только оверлей ||| Overlay only
+Ищем игру… ||| Looking for the game…
+указать ||| set
+Локаций на карте ||| Locations on the map
+2D-уровни и помещения ||| 2D levels & rooms
+со своими картами ||| with their own maps
+Карты без интернета ||| Offline maps
+Карты сохраняются на компьютер — оверлей открывается мгновенно ||| Maps are saved to your computer — the overlay opens instantly
+Скачать все карты ||| Download all maps
+скачивать автоматически ||| download automatically
+2D-уровни и особые помещения ||| 2D levels & special rooms
+Двухмерные прыжки, сны Пенаконии и закрытые зоны со своими картами ||| 2D jumps, Penacony dreams and closed areas with their own maps
+скачать заранее ||| download in advance
+Обновления меток ||| Marker updates
+Новые локации и метки подтягиваются сами, без переустановки ||| New locations and markers arrive by themselves, no reinstall needed
+Проверить сейчас ||| Check now
+Карта следует за персонажем ||| Map follows your character
+Оверлей смотрит на мини-карту игры и показывает, где вы стоите ||| The overlay watches the game minimap and shows where you are
+Запустите ||| Launch
+игру и оверлей. ||| the game and the overlay.
+Нажмите в оверлее кнопку ||| In the overlay press
+или ||| or
+— программа сама найдёт мини-карту. ||| — the program will find the minimap itself.
+Играйте: точка на карте — это вы. Локация и этаж переключаются сами, открыли сундук клавишей ||| Play: the dot on the map is you. Location and floor switch by themselves; open a chest with
+— он отметится сам. ||| — it gets marked automatically.
+2D-уровни и сны открываются сами, но точка персонажа внутри не показывается — отмечайте предметы правым кликом по метке. ||| 2D levels and dreams open by themselves, but your position is not shown inside — mark items with a right click on the marker.
+Горячие клавиши ||| Hotkeys
+Работают прямо в игре; поменять можно в настройках оверлея ||| Work right in the game; change them in the overlay settings
+Открывать оверлей сразу ||| Open the overlay right away
+Без этого окна. Лаунчер останется в меню значка в трее ||| Without this window. The launcher stays in the tray icon menu
+Скачивать карты автоматически ||| Download maps automatically
+Чтобы оверлей работал без интернета ||| So the overlay works offline
+Скачать 2D-уровни заранее ||| Download 2D levels in advance
+Иначе они загрузятся при первом открытии ||| Otherwise they load when first opened
+Лавандовая тема лаунчера ||| Lavender launcher theme
+Язык ||| Language
+Language — интерфейс и названия в игре ||| Interface and in-game names
+Авто ||| Auto
+Русский ||| Русский
+Игра ||| Game
+Выбрать… ||| Browse…
+Найти автоматически ||| Find automatically
+Папки ||| Folders
+Прогресс и настройки хранятся отдельно и не пропадают при обновлении ||| Progress and settings are stored separately and survive updates
+Папка данных ||| Data folder
+Папка программы ||| Program folder
+Версия ||| Version
+Неофициальная фанатская программа: карта сундуков и коллекционных предметов поверх игры. ||| Unofficial fan-made program: a map of chests and collectibles on top of the game.
+Что нового в ||| What's new in
+Персонажи и сборки. ||| Characters & builds.
+Для каждого героя — лучшие комплекты реликвий, украшения, основные и дополнительные характеристики и световой конус. Данные обновляются сами. ||| For every character — best relic sets, ornaments, main stats, substats and Light Cone. Data updates automatically.
+Ваш аккаунт по UID. ||| Your account by UID.
+Введите UID — программа загрузит героев с витрины профиля, оценит билд в процентах и подскажет, что улучшить. ||| Enter your UID — the program loads the characters from your profile showcase, rates each build in percent and suggests what to improve.
+Оценка реликвий. ||| Relic scoring.
+Каждая реликвия получает оценку для подходящих героев и совет: оставить, качать или пустить в корм. Весь инвентарь — из файла HSR-Scanner или Reliquary Archiver. ||| Every relic gets a score for the characters it suits and advice: keep, level up or use as fodder. Import your whole inventory from an HSR-Scanner or Reliquary Archiver file.
+Калькулятор урона. ||| Damage calculator.
+Меняйте конус, эйдолоны, команду и реликвии — урон каждой способности пересчитывается сразу. ||| Change the Light Cone, Eidolons, team and relics — the damage of each ability is recalculated instantly.
+Мета и команды. ||| Meta & teams.
+Сильные команды для каждого героя и подбор из ваших персонажей. ||| Strong teams for every character and team picks from your own roster.
+Интерфейс на русском и английском — переключается в настройках. ||| Interface in Russian and English — switch it in Settings.
+Окно лаунчера можно растянуть ||| The launcher window can be resized
+и развернуть на весь экран. ||| and maximized.
+Оценка реликвии прямо в игре. ||| Relic rating right in the game.
+Откройте реликвию и нажмите Ctrl+Shift+R — оверлей прочитает её с экрана и покажет оценку (бета). ||| Open a relic and press Ctrl+Shift+R — the overlay reads it from the screen and shows its score (beta).
+Инструкция ||| Guide
+Удалить программу… ||| Uninstall…
+Метки и карты — star-rail-map.appsample.com · 2D-уровни — интерактивная карта HoYoLAB · Расчёты и сборки — ||| Markers and maps — star-rail-map.appsample.com · 2D levels — HoYoLAB interactive map · Calculations and builds —
+(MIT) · Профили — Enka.Network · Honkai: Star Rail © HoYoverse. Программа не связана с HoYoverse. ||| (MIT) · Profiles — Enka.Network · Honkai: Star Rail © HoYoverse. Not affiliated with HoYoverse.
+Что нового ||| What's new
+Все системы в порядке ||| All systems OK
+ещё не проверялись ||| not checked yet
+сегодня ||| today
+вчера ||| yesterday
+в ||| in
+из ||| of
+мире ||| world
+мирах ||| worlds
+На карте ||| On the map:
+и ||| and
+, сундуков — ||| , chests —
+. Проверено ||| . Checked
+локация ||| location
+локации ||| locations
+локаций ||| locations
+2D-уровень ||| 2D level
+2D-уровня ||| 2D levels
+2D-уровней ||| 2D levels
+актуально ||| up to date
+давно не проверялось ||| not checked for a while
+не проверялось ||| not checked
+всё скачано ||| all downloaded
+Все ||| All
+уже на компьютере — интернет не нужен. ||| are already on this computer — no internet needed.
+карта ||| map
+карты ||| maps
+карт ||| maps
+Скачано ||| Downloaded
+. Можно уже играть — загрузка продолжится в фоне. ||| . You can play already — downloading continues in the background.
+. Остальные загрузятся, когда вы их откроете. ||| . The rest will load when you open them.
+Часть карт не скачалась — попробуйте позже. ||| Some maps failed to download — try again later.
+Пауза ||| Pause
+Проверить ||| Check
+Докачать ||| Resume
+по мере открытия ||| on demand
+Карты всех 2D-уровней сохранены на компьютере. ||| Maps of all 2D levels are saved on this computer.
+частей. ||| parts.
+Нажмите «Докачать» выше, чтобы продолжить. ||| Press “Resume” above to continue.
+Каждый уровень скачивается при первом входе. Можно скачать все сразу — около ||| Each level is downloaded on first entry. You can download them all at once — about
+МБ. ||| MB.
+Около ||| About
+МБ. Иначе каждый уровень загрузится при первом открытии ||| MB. Otherwise each level loads when first opened
+настроено ||| set up
+Мини-карта уже найдена. Включайте отслеживание кнопкой в оверлее — и карта поедет за вами. ||| The minimap is already found. Turn on tracking with the button in the overlay — and the map will follow you.
+не настроено ||| not set up
+Настраивается один раз, за пару секунд: ||| One-time setup, takes a couple of seconds:
+Показать / скрыть оверлей ||| Show / hide overlay
+Клики сквозь окно ||| Click-through
+Отслеживание позиции ||| Position tracking
+Отметить ближайший сундук ||| Mark nearest chest
+Отменить отметку ||| Undo mark
+Открыть 2D-уровень рядом ||| Open nearby 2D level
+Компактный режим ||| Compact mode
+Оценить реликвию на экране ||| Rate the relic on screen
+изменить ||| change
+Игра не найдена автоматически — ||| Game not found automatically —
+Не найдена — укажите StarRail.exe или лаунчер HoYoPlay ||| Not found — select StarRail.exe or the HoYoPlay launcher
+указать путь ||| set path
+Скачиваем карты… ||| Downloading maps…
+Игра не найдена — укажите путь ||| Game not found — set the path
+Скачаны не все карты ||| Not all maps downloaded
+Готов к запуску · карты догружаются ||| Ready · maps are still downloading
+Игра не найдена — укажите StarRail.exe или лаунчер HoYoPlay ||| Game not found — select StarRail.exe or the HoYoPlay launcher
+Не удалось запустить игру: ||| Could not start the game:
+ошибка ||| error
+Путь к игре сохранён ||| Game path saved
+Игра найдена ||| Game found
+Не нашли игру — укажите путь вручную ||| Game not found — set the path manually
+Лаунчер можно открыть из меню значка в трее или ярлыком в «Пуске» ||| You can open the launcher from the tray icon menu or the Start menu shortcut
+2D-уровни скачиваются в фоне — можно играть ||| 2D levels are downloading in the background — you can play
+проверяем… ||| checking…
+Сайт недоступен — пока работают сохранённые метки ||| Site unavailable — saved markers keep working
+Метки обновлены ||| Markers updated
+новых локаций: ||| new locations:
+Всё актуально — новых меток нет ||| Everything is up to date — no new markers
+Не получилось проверить, попробуйте позже ||| Could not check, try again later
+Файл инструкции не найден ||| Guide file not found
+Не удалось открыть папку ||| Could not open the folder
+Что-то пошло не так при запуске — перезапустите программу ||| Something went wrong on startup — restart the program
+Прозрачность ||| Opacity
+Мини-карта откалибрована ||| Minimap calibrated
+Запуск от имени администратора отменён ||| Running as administrator was cancelled
+Активация ||| Activation
+Сначала активируйте программу ||| Activate the program first
+Это не похоже на ключ. Скопируйте его целиком — он начинается с HSRO- ||| This doesn't look like a key. Copy the whole key — it starts with HSRO-
+Ключ не подходит. Проверьте, что скопировали его полностью, без лишних символов ||| This key doesn't fit. Make sure you copied all of it, with no extra characters
+Действует до {d} ||| Valid until {d}
+осталось {n} ||| {n} left
+Осталось {n}. Все функции доступны. ||| {n} left. All features are available.
+Ключ закончится через {n} ||| Your key expires in {n}
+Бессрочный ключ ||| Permanent key
+Программа активирована ||| The program is activated
+активна ||| active
+Срок ключа закончился {d}. ||| The key expired on {d}.
+Ключ отключён автором. ||| The key has been disabled by the author.
+Программа не активирована ||| The program is not activated
+Карта сундуков, отслеживание и раздел «Персонажи» откроются после активации. ||| The chest map, tracking and the Characters section unlock after activation.
+Вставьте ключ: HSRO-… ||| Paste your key: HSRO-…
+Активировать ||| Activate
+Ввести другой ключ ||| Enter another key
+Где взять ключ ||| Where to get a key
+ID ключа ||| Key ID
+Готово! Программа активирована ||| Done! The program is activated
+активировать ||| activate
+ввести ключ ||| enter a key
+ввести новый ||| enter a new one
+Ключи пока не продаются. ||| Keys are not on sale yet.
+Купите ключ в одном из магазинов ниже — он придёт сразу после оплаты. ||| Buy a key in one of the shops below — you'll get it right after payment.
+Срок этого ключа закончился {d}. ||| This key expired on {d}.
+Этот ключ отключён автором. ||| This key has been disabled by the author.
+Новый ключ можно купить на {s} ||| You can buy a new key on {s}
+Ключ продаётся на {s}: после оплаты он придёт сразу, автоматически. Скопируйте его и вставьте в поле выше. ||| Keys are sold on {s}: the key arrives automatically right after payment. Copy it and paste it into the field above.
+Купить на {s} ||| Buy on {s}
+Ключ скоро закончится. Купите новый и вставьте его ниже. ||| Your key expires soon. Buy a new one and paste it below.
+Активация ключом. ||| Key activation.
+Ключ покупается на FunPay и приходит сразу после оплаты; первые 3 дня можно пользоваться бесплатно. ||| Keys are sold on FunPay and arrive right after payment; the first 3 days are free.

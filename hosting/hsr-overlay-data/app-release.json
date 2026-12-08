@@ -1,0 +1,53 @@
+{
+  "version": "2.0.0",
+  "url": "https://github.com/g9620432-design/HSR-CHESTOVERLAY/releases/download/v2.0.0/HSR-Chest-Overlay-Setup-2.0.0.exe",
+  "sha256": "fd94beb6fdd119658345bfd632b20fe0671ff6b83c26522fdde6a0d063546abd",
+  "notes": {
+    "ru": "Новое: «Прыжки» — история круток и гарант, «Прокачка» — материалы на персонажа, «Сегодня» — сброс дня, энергия и промокоды. Звук рядом с сундуком, время маршрута, обновление в один клик.",
+    "en": "New: Warps — warp history and pity, Planner — materials per character, Today — resets, Trailblaze Power and promo codes. Chest chime, route time, one-click update."
+  },
+  "revoked": [],
+  "shops": [
+    {
+      "name": "FunPay",
+      "url": "https://funpay.com/lots/offer?id=81236897",
+      "price": {
+        "ru": "300 ₽ навсегда",
+        "en": "300 RUB lifetime"
+      },
+      "plans": [
+        {
+          "days": 7,
+          "price": {
+            "ru": "99 ₽",
+            "en": "99 RUB"
+          },
+          "url": "https://funpay.com/users/8419006/"
+        },
+        {
+          "days": 14,
+          "price": {
+            "ru": "149 ₽",
+            "en": "149 RUB"
+          },
+          "url": "https://funpay.com/users/8419006/"
+        },
+        {
+          "days": 30,
+          "price": {
+            "ru": "199 ₽",
+            "en": "199 RUB"
+          },
+          "url": "https://funpay.com/users/8419006/"
+        },
+        {
+          "days": 0,
+          "price": {
+            "ru": "300 ₽",
+            "en": "300 RUB"
+          }
+        }
+      ]
+    }
+  ]
+}

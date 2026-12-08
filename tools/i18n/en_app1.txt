@@ -1,0 +1,287 @@
+— снять — ||| — remove —
+Собираемое ||| Collectibles
+Места и объекты ||| Places & objects
+Противники и боссы ||| Enemies & bosses
+Клики сквозь окно (в игру) ||| Click-through (to the game)
+Отметить ближайшее как «Собрано» ||| Mark nearest as “Collected”
+Отменить последнюю отметку ||| Undo last mark
+Отслеживание позиции вкл/выкл ||| Position tracking on/off
+Определить локацию ||| Detect location
+Непрозрачность + ||| Opacity +
+Непрозрачность − ||| Opacity −
+Маршрут по сундукам вкл/выкл ||| Chest route on/off
+Радар у мини-карты вкл/выкл ||| Minimap radar on/off
+Прогресс исследования ||| Exploration progress
+Быстрый фильтр ||| Quick filter
+Отложить ближайшую метку ||| Postpone nearest marker
+Войти в ближайший 2D-уровень / вернуться назад ||| Enter nearest 2D level / go back
+Обычные ||| Basic
+Обычный сундук ||| Basic Treasure
+Ценные ||| Bountiful
+Ценный сундук ||| Bountiful Treasure
+Роскошные ||| Precious
+Роскошный сундук ||| Precious Treasure
+Всё ||| All
+Показать все типы меток, включая противников ||| Show all marker types, including enemies
+Только сундуки (и ваши метки) ||| Chests only (and your markers)
+Сундуки, материалы для чтения, пузыри памяти, головоломки и прочее собираемое ||| Chests, readables, memory bubbles, puzzles and other collectibles
+Места ||| Places
+Пространственные якоря, магазины, NPC и другие места и объекты ||| Space Anchors, shops, NPCs and other places and objects
+Мой набор ||| My preset
+Ваш сохранённый набор фильтров ||| Your saved filter preset
+Сундуки (все виды) ||| Chests (all kinds)
+Мои метки ||| My markers
+Моя метка ||| My marker
+Двухмерный прыжок ||| 2D jump
+Мир грёз ||| Dreamscape
+Особое помещение ||| Special room
+Особая зона ||| Special area
+Мир ||| World
+⏸ Отложено: ||| ⏸ Postponed:
+Больше не отложено: ||| No longer postponed:
+Метка добавлена: ||| Marker added:
+Метка удалена ||| Marker deleted
+Нечего отменять ||| Nothing to undo
+Отменено ||| Undone
+Отменено отметок: ||| Marks undone:
+Отменить ||| Undo
+Отмена ||| Cancel
+＋ Поставить свою метку ||| ＋ Place my marker
+Следование за игроком выключено (кнопка ➤ или Ctrl+Shift+L) ||| Follow player is off (➤ button or Ctrl+Shift+L)
+Внутри 2D-уровня точка персонажа не показывается — отмечайте предметы правым кликом по значку ||| Your position isn't shown inside a 2D level — mark items with a right click on the icon
+Персонаж — ||| Character —
+Вернуться ||| Return
+Вернуться ( ||| Return (
+Назад ||| Back
+Вложенная карта ||| Nested map
+Собрано в этой карте ||| Collected on this map
+нет предметов ||| no items
+Рядом нет входа в 2D-уровень или особое помещение ||| No 2D level or special room entrance nearby
+рядом · внутри ||| nearby · inside
+Открыть ||| Open
+предмет ||| item
+предмета ||| items
+предметов ||| items
+Этаж: ||| Floor:
+Этаж ||| Floor
+Этаж − ||| Floor −
+Диорама ||| Diorama
+меток ||| markers
+— нажмите, чтобы приблизить ||| — click to zoom in
+, не отмечено ||| , not marked
+(сундуков: ||| (chests:
+✓ Собрано: ||| ✓ Collected:
+Не собрано: ||| Not collected:
+Правый клик ||| Right click
+по метке — быстро отметить; по пустому месту — новая своя метка. ||| on a marker — quick mark; on an empty spot — a new custom marker.
+моя метка ||| my marker
+собрано ||| collected
+отложено ||| postponed
+Нельзя взять сейчас (головоломка, ключ, сюжет) — вернуться позже ||| Can't get it now (puzzle, key, story) — come back later
+↺ Не собрано ||| ↺ Not collected
+✓ Собрано ||| ✓ Collected
+▶ Не откладывать ||| ▶ Don't postpone
+⏸ Отложить ||| ⏸ Postpone
+✎ Заметка ||| ✎ Note
+＋ Заметка ||| ＋ Note
+Переименовать ||| Rename
+Удалить ||| Delete
+Открыть эту метку на сайте (скриншоты, комментарии) ||| Open this marker on the website (screenshots, comments)
+На сайте ↗ ||| On the website ↗
+Удалить метку ||| Delete marker
+Удалить свою метку « ||| Delete your marker “
+Перейти к карте ||| Go to map
+Предметов для сбора нет ||| No collectibles
+Внутри: ||| Inside:
+Какой вариант откроется — зависит от времени суток в игре (рассвет / вечная ночь). ||| Which variant opens depends on the in-game time of day (dawn / eternal night).
+Загрузка фото и советов… ||| Loading photos and tips…
+Фото и советы сейчас недоступны (нет связи с сайтом). ||| Photos and tips are unavailable right now (no connection to the website).
+Загрузка фото… ||| Loading photo…
+Фото этой метки пока нет. ||| No photo for this marker yet.
+Открыть на сайте ↗ ||| Open on the website ↗
+фото и советы — от игроков star-rail-map ||| photos and tips from star-rail-map players
+Автоматический перевод комментария с сайта ||| Automatic translation of a website comment
+ещё ||| more
+на сайте ↗ ||| on the website ↗
+Фото — от игроков star-rail-map.appsample.com ||| Photo from star-rail-map.appsample.com players
+Не удалось загрузить фото ||| Could not load the photo
+Назад (←) ||| Back (←)
+Вперёд (→) ||| Forward (→)
+фото: ||| photo:
+Например: нужен ключ / открыть после квеста / головоломка на 2 этаже ||| E.g.: needs a key / open after the quest / puzzle on floor 2
+Заметка — ||| Note —
+Сохранить ||| Save
+Удалить заметку ||| Delete note
+Заметка сохранена ||| Note saved
+Заметка удалена ||| Note deleted
+Название, например «Сундук за дверью» ||| Name, e.g. “Chest behind the door”
+Новая метка ||| New marker
+Переименовать метку ||| Rename marker
+Заметка (необязательно) ||| Note (optional)
+Метка появится на текущем этаже. Её можно отмечать как «Собрано», откладывать и искать. ||| The marker appears on the current floor. You can mark it “Collected”, postpone and search it.
+Добавить ||| Add
+Сундуки в локации ||| Chests in this location
+Нажмите — прогресс исследования ||| Click — exploration progress
+Всё собираемое в локации (сундуки, материалы для чтения, пузыри памяти и т.д.) ||| All collectibles in this location (chests, readables, memory bubbles, etc.)
+Отложено на этой карте ||| Postponed on this map
+Предметы в 2D-уровнях и особых помещениях этой локации ( ||| Items in 2D levels and special rooms of this location (
+Нажмите — список входов ||| Click — list of entrances
+— не отмечено: ||| — not marked:
+Рядом с персонажем нет несобранных меток ||| No uncollected markers near your character
+Рядом с прицелом (центр карты) нет несобранных меток ||| No uncollected markers near the crosshair (map center)
+Рядом нет несобранных меток ||| No uncollected markers nearby
+✓ Авто: ||| ✓ Auto:
+✓ Получено: ||| ✓ Received:
+Окно награды не появилось — не отмечено: ||| No reward window appeared — not marked:
+Отметить ||| Mark
+Следование за игроком: вкл ||| Follow player: on
+Следование за игроком: выкл ||| Follow player: off
+Вы в локации « ||| You are in “
+Отмечайте предметы правым кликом по значку. ||| Mark items with a right click on the icon.
+Вы вошли: « ||| You entered “
+» — по выходу карта вернётся сама. ||| ” — the map switches back when you leave.
+Определение локации работает при включённом отслеживании позиции ||| Location detection works when position tracking is on
+Не получилось уверенно определить локацию. Пройдите немного в игре и повторите — или выберите карту в списке. ||| Couldn't reliably detect the location. Walk a bit in the game and try again — or pick the map from the list.
+✓ Пройдено: ||| ✓ Completed:
+Отслеживание позиции включено ||| Position tracking on
+Не удалось запустить захват экрана: ||| Could not start screen capture:
+Отслеживание позиции выключено ||| Position tracking off
+Настройка отслеживания позиции ||| Position tracking setup
+Программа будет смотреть на ||| The program will watch the
+мини-карту игры ||| game minimap
+(левый верхний угол экрана), находить ваше место на карте и сама отмечать сундук, когда вы нажмёте ||| (top-left corner of the screen), find your place on the map and mark a chest by itself when you press
+рядом с ним. ||| next to it.
+Игра должна быть в режиме ||| The game must be in
+«Оконный» ||| “Windowed”
+«Полноэкранный без рамки» ||| “Borderless fullscreen”
+на выбранном мониторе. ||| mode on the selected monitor.
+Нажмите «Сделать снимок» — через 3 секунды будет сделан снимок экрана. Переключитесь в игру, чтобы мини-карта была видна. ||| Press “Take screenshot” — a screenshot is taken in 3 seconds. Switch to the game so the minimap is visible.
+Затем обведите кругом мини-карту и нажмите Enter. ||| Then circle the minimap and press Enter.
+Позже ||| Later
+Сделать снимок через 3 с ||| Take screenshot in 3 s
+Снимок экрана через 3 секунды — переключитесь в игру ||| Screenshot in 3 seconds — switch to the game
+Сначала включите отслеживание позиции ||| Turn on position tracking first
+Подбор масштаба… (несколько секунд) ||| Finding the scale… (a few seconds)
+Масштаб найден (уверенность ||| Scale found (confidence
+Не удалось уверенно подобрать масштаб. Встаньте в игре рядом со стенами/поворотами и повторите. ||| Couldn't reliably find the scale. Stand near walls/corners in the game and try again.
+сундуков ||| chests
+Маршрут: ||| Route:
+от ||| from
+вашей позиции ||| your position
+центра карты ||| the map center
+На этом этаже всё собрано — маршрут пуст ||| Everything on this floor is collected — the route is empty
+Маршрут выключен ||| Route off
+Радар включён (рядом с мини-картой) ||| Radar on (next to the minimap)
+Радар включён — появится при включённом отслеживании позиции ||| Radar on — it appears when position tracking is on
+Радар выключен ||| Radar off
+Отслеживание выключено ||| Tracking off
+Запуск захвата экрана… ||| Starting screen capture…
+Загружаю карту… ||| Loading the map…
+Нужна настройка мини-карты (⚙ → Отслеживание) ||| Minimap setup needed (⚙ → Tracking)
+Подбираю масштаб мини-карты… ||| Finding the minimap scale…
+Ищу персонажа на карте… ||| Looking for your character on the map…
+Персонаж на карте ||| Character on the map
+Уточняю позицию… ||| Refining position…
+Ищу, где вы… пройдите немного в игре ||| Looking for you… walk a bit in the game
+Ищу, где вы… ||| Looking for you…
+Мини-карта не видна ||| Minimap not visible
+Пауза: игра не активна ||| Paused: game not active
+Ошибка отслеживания ||| Tracking error
+Внутри уровня — отмечайте кликом ||| Inside a level — mark by clicking
+Уточняю локацию… ||| Refining location…
+Персонаж на другой карте ||| Character is on another map
+Жду окно награды… ||| Waiting for the reward window…
+Горячая клавиша ||| Hotkey
+— включить/выключить отслеживание позиции ||| — turn position tracking on/off
+Клики сквозь окно: ||| Click-through:
+Игра активна ||| Game active
+ПКМ по метке — отметить ||| Right-click a marker to mark it
+Маршрут: всё собрано ||| Route: all collected
+мс ||| ms
+Данные карты обновлены с сайта ||| Map data updated from the website
+и ещё ||| and
+Новые локации с сайта: ||| New locations from the website:
+Навигация ||| Navigation
+Поиск локации или мира… ||| Search a location or world…
+Новая локация: недавно появилась на сайте ||| New location: recently added to the website
+новое ||| new
+Двухмерные прыжки ||| 2D jumps
+Сны и вложенные зоны ||| Dreams and nested areas
+Особые помещения ||| Special rooms
+2D-уровни и особые зоны ||| 2D levels and special areas
+Список входов с прогрессом ||| Entrances with progress
+сундуки ||| chests
+Ничего не найдено ||| Nothing found
+предметов нет ||| no items
+вход внутри « ||| entrance inside “
+рядом с вами ||| near you
+Показать вход на карте ||| Show the entrance on the map
+Значок входа показывает, сколько предметов внутри ещё не собрано. Нажмите на вход — откроется карта уровня со всеми сундуками и предметами ||| The entrance icon shows how many items inside are not collected yet. Click an entrance to open the level map with all chests and items
+Только незавершённые ||| Unfinished only
+В « ||| “
+» нет 2D-уровней и особых помещений. Они есть в Двумернии и Звездограде (двухмерные прыжки), Пенаконии (сны) и Амфореусе (особые помещения). ||| ” has no 2D levels or special rooms. They exist in Planarcadia and Astropolis (2D jumps), Penacony (dreams) and Amphoreus (special rooms).
+, или нажмите ||| , or press
+рядом со входом ||| next to an entrance
+Другие локации ||| Other locations
+«Мой набор» пока не сохранён: настройте фильтры и нажмите «Сохранить как мой набор» (Фильтры → внизу) ||| “My preset” isn't saved yet: set up the filters and press “Save as My preset” (Filters → bottom)
+Фильтр: ||| Filter:
+Текущие фильтры сохранены как «Мой набор» ||| Current filters saved as “My preset”
+сундуки: собрано ||| chests: collected
+На этой карте нет сундуков ||| No chests on this map
+сундук ||| chest
+Показаны ближайшие ||| Showing the nearest
+Поиск меток на карте… ||| Search markers on the map…
+Показывать ||| Show
+Только несобранное ||| Uncollected only
+Маршрут по ||| Route through
+Все фильтры и типы меток… ||| All filters and marker types…
+Прогресс исследования… ||| Exploration progress…
+видимым меткам ||| visible markers
+сундукам ||| chests
+Фильтры и метки ||| Filters & markers
+Поиск: «роскошный», «книга», текст заметки… ||| Search: “precious”, “book”, note text…
+Искать во всех локациях ||| Search in all locations
+Виды сундуков ||| Chest kinds
+Только несобранное (скрыть «Собрано») ||| Uncollected only (hide “Collected”)
+Прицел в центре карты (для «Отметить ближайшую») ||| Crosshair in the map center (for “Mark nearest”)
+Линия к ближайшему сундуку (при отслеживании позиции) ||| Line to the nearest chest (with position tracking)
+все ||| all
+ничего ||| none
+Влево ||| Left
+Вверх ||| Up
+Вниз ||| Down
+Вправо ||| Right
+Шаг, пикселей изображения ||| Step, image pixels
+Сохранить как «Мой набор» ||| Save as “My preset”
+Эта карта ||| This map
+Если в игре зона уже пройдена на 100%, можно отметить всё сразу. ||| If the area is already 100% explored in the game, you can mark everything at once.
+Отметить все сундуки ||| Mark all chests
+Отметить все видимые ||| Mark all visible
+Снять отметки на карте ||| Clear marks on the map
+Подстройка карты ||| Map alignment
+Если иконки стоят чуть мимо объектов на изображении — сдвиньте изображение этого этажа. Позиция игрока сдвигается вместе с ним. ||| If icons are slightly off the objects in the image, shift this floor's image. The player position shifts with it.
+сброс ||| reset
+сдвиг ||| offset
+без сдвига ||| no offset
+Все сундуки уже отмечены ||| All chests are already marked
+Отметить сундуки ||| Mark chests
+Отметить как «Собрано» все сундуки в локации « ||| Mark all chests in “
+шт., все этажи)? ||| pcs, all floors) as “Collected”?
+Отмечено сундуков: ||| Chests marked:
+Нечего отмечать ||| Nothing to mark
+Отметить всё видимое ||| Mark all visible
+Отметить как «Собрано» все видимые типы меток в локации « ||| Mark all visible marker types in “
+Отмечено: ||| Marked:
+На этой карте нет отметок ||| No marks on this map
+Снять отметки ||| Clear marks
+Снять все отметки ( ||| Clear all marks (
+) в локации « ||| ) in “
+»? Это можно отменить кнопкой «Отменить». ||| ”? You can revert this with “Undo”.
+Снять ||| Clear
+Снято отметок: ||| Marks cleared:
+↳ 2D-уровни и помещения ||| ↳ 2D levels & rooms
+Всего ||| Total
+Всё собираемое ||| All collectibles
+Отложено: ||| Postponed:
+моих меток: ||| my markers:
+Стандартные ||| Standard

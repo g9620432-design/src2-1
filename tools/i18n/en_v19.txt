@@ -1,0 +1,15 @@
+Этот ключ для более новой версии программы — скачайте последнюю версию и вставьте ключ снова. ||| This key is for a newer version of the app — download the latest version and paste the key again.
+осталось меньше {h} ч ||| less than {h} h left
+Навсегда ||| Lifetime
+Ключ продаётся на {s} — {t}. Он придёт сразу после оплаты, автоматически. ||| Keys are sold on {s} — {t}. The key arrives automatically right after payment.
+Срок считается с момента активации. ||| The term starts when you activate the key.
+Ключ на {n} ||| Key for {n}
+действует до {d} ||| valid until {d}
+Ключ скоро закончится. Купите новый и вставьте его ниже — его срок добавится к оставшемуся. ||| Your key expires soon. Buy a new one and paste it below — its time will be added to what's left.
+Ключ закончится меньше чем через {h} ч ||| Your key expires in less than {h} h
+Ключи на 7, 14 и 30 дней — или навсегда. ||| Keys for 7, 14 and 30 days — or lifetime.
+Выберите срок в разделе «Активация» — ключ приходит с FunPay сразу после оплаты. ||| Choose the term in “Activation” — the key arrives from FunPay right after payment.
+Срок — с момента активации. ||| The term starts at activation.
+Не с покупки, а переустановка программы его не сбрасывает. ||| Not at purchase, and reinstalling the app doesn't reset it.
+Продление без потерь. ||| Renew without losing days.
+Новый ключ, вставленный до конца срока, добавляет свои дни к оставшимся. ||| A new key pasted before the term ends adds its days to the time left.

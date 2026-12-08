@@ -1,0 +1,229 @@
+# 2.1: надёжность, лёгкий режим, отчёты о сбоях, карта, прыжки, прокачка, «Сегодня», уведомления
+Окно программы закрылось с ошибкой ||| The program window closed with an error
+Программа уже восстановилась сама. Отправить автору анонимный отчёт? В нём только версия программы и Windows и место ошибки — без ключа, ника и файлов. ||| The program has already recovered on its own. Send an anonymous report to the author? It contains only the program and Windows versions and where the error happened — no key, nickname or files.
+Отправлять всегда ||| Always send
+Отправить сейчас ||| Send now
+Не отправлять ||| Don't send
+МБ ||| MB
+Готово — программа перезапускается… ||| Done — the program is restarting…
+Лёгкий режим ||| Lite mode
+Для слабых ПК: без 3D и анимаций, слежение реже — меньше нагрузка на процессор ||| For low-end PCs: no 3D or animations, less frequent tracking — lower CPU load
+Включён сам: компьютер слабый (мало ядер или памяти). Можно выключить ||| Turned on automatically: this PC is low-end (few cores or little memory). You can turn it off
+Лёгкий режим (слабый ПК) ||| Lite mode (low-end PC)
+ — включён сам |||  — turned on automatically
+Без анимаций и размытия, слежение реже и в один поток — для слабых ПК и ноутбуков ||| No animations or blur, less frequent single-thread tracking — for low-end PCs and laptops
+Уведомления Windows ||| Windows notifications
+Напоминания приходят, даже когда программа свёрнута в трей ||| Reminders arrive even when the program is minimized to the tray
+Проверить ||| Test
+Энергия освоения почти полная ||| Trailblaze Power almost full
+Когда энергия дойдёт до ||| When Power reaches
+(впишите текущую энергию в «Сегодня») ||| (enter your current Power in “Today”)
+Конец недели ||| End of the week
+За несколько часов до сброса, если недельные дела не отмечены ||| A few hours before the reset if weekly tasks are not checked
+Новые промокоды ||| New promo codes
+Проверка раз в 3 часа ||| Checked every 3 hours
+Баннеры и события ||| Banners and events
+Новый баннер и последний день события с нефритом ||| A new banner and the last day of an event with Stellar Jade
+Новые локации на карте ||| New locations on the map
+Когда на сайте появляются новые карты ||| When new maps appear on the site
+Срок ключа ||| Key expiry
+За 2 дня до окончания ключа на время ||| 2 days before a timed key expires
+Windows не показал уведомление — проверьте «Уведомления» в параметрах Windows ||| Windows did not show the notification — check “Notifications” in Windows Settings
+Нет связи с календарём — покажем, когда появится интернет ||| No connection to the calendar — it will appear when you are online
+через {l} ||| in {l}
+ещё {l} ||| {l} left
+Персонаж ||| Character
+Световой конус ||| Light Cone
+Баннеры ||| Banners
+без интернета — данные могли устареть ||| offline — data may be outdated
+Испытания: до смены ||| Endgame modes: until rotation
+События ||| Events
+календарь ||| calendar
+списком ||| as a list
+Событий сейчас нет ||| No events right now
+Зал забвения ||| Memory of Chaos
+Чистый вымысел ||| Pure Fiction
+Иллюзия конца ||| Apocalyptic Shadow
+Испытание ||| Challenge
+Звёздный нефрит ||| Stellar Jade
+# прыжки 2.1
+прыжков: {n} ||| warps: {n}
+Например: основной ||| E.g.: main
+Подписать аккаунт ||| Name this account
+Точно удалить историю этого UID? ||| Really delete this UID's history?
+Удалить аккаунт ||| Delete account
+Все аккаунты хранятся отдельно — переключайтесь кнопками ||| Every account is stored separately — switch with the buttons
+Второй аккаунт? Войдите в него в игре, откройте «Историю» и нажмите «Обновить» ||| Second account? Log into it in the game, open “History” and press “Update”
+Сначала загрузите историю прыжков — кнопка «Обновить из игры» выше. ||| Load your warp history first — the “Update from game” button above.
+на {n}-м прыжке ||| on warp {n}
+проигрыш 50/50 ||| lost 50/50
+у всех ≈{n} ||| everyone ≈{n}
+у вас {n} ||| you {n}
+5★ пока не выпадали — оценим удачу после первой звезды. ||| No 5★ yet — your luck will be rated after the first one.
+Вам везёт больше, чем {p}% игроков ||| You are luckier than {p}% of players
+Всего 5★ ||| Total 5★
+50/50 выиграно ||| 50/50 won
+обычно — половина ||| usually — half
+Персонаж в среднем ||| Character average
+Конус в среднем ||| Light Cone average
+Считаем по официальным шансам: 0,6% за прыжок, с 74-го шанс растёт, на 90-м — точно. В среднем 5★ выпадает на 62-м прыжке (конус — на 53-м). ||| Based on the official rates: 0.6% per warp, rising from warp 74, guaranteed at 90. On average a 5★ drops on warp 62 (Light Cone — on warp 53).
+удачливее {p}% игроков ||| luckier than {p}% of players
+у вас в среднем ||| your average
+у всех ||| everyone
+Зелёные столбики — 5★ выпал рано, красные — почти на гаранте. Красная точка — проигранное 50/50. ||| Green bars — the 5★ came early, red — almost at pity. A red dot — a lost 50/50.
+Очень везёт ||| Very lucky
+Везёт больше среднего ||| Luckier than average
+Обычная удача ||| Average luck
+Чуть меньше среднего ||| A bit below average
+Не везёт — но гарант всё равно спасёт ||| Unlucky — but pity will save you anyway
+не нужен ||| not needed
+получить (E0) ||| get it (E0)
+{n} копия (E{e}) ||| {n} copies (E{e})
+{n} копии (E{e}) ||| {n} copies (E{e})
+{n} копий (E{e}) ||| {n} copies (E{e})
+получить (S1) ||| get it (S1)
+{n} копия (S{n}) ||| {n} copies (S{n})
+{n} копии (S{n}) ||| {n} copies (S{n})
+{n} копий (S{n}) ||| {n} copies (S{n})
+Выберите, что хотите получить. ||| Choose what you want to get.
+уже хватает ||| already enough
+≈{d} дн. — к {date} ||| ≈{d} days — by {date}
+укажите доход в день ||| enter your daily income
+с {a} по {b} ||| {a} – {b}
+до {b} ||| until {b}
+к концу ≈{n} пр. ||| by the end ≈{n} warps
+шанс получить всё уже сейчас ||| chance to get everything right now
+у вас {n} прыжков ||| you have {n} warps
+в среднем нужно ||| needed on average
+нефрита ||| jade
+чтобы шанс был 50% ||| for a 50% chance
+не хватает {n} ||| {n} short
+чтобы шанс был 90% ||| for a 90% chance
+в худшем случае ||| worst case
+100% — по гаранту ||| 100% — by pity
+Хватит ли к баннерам (с учётом дохода) ||| Enough by these banners? (with income)
+Копилка: хватит ли на персонажа ||| Savings: enough for the character?
+Считает шанс по вашему счётчику и гаранту — сколько прыжков нужно и когда накопите ||| Calculates the chance from your pity and guarantee — how many warps you need and when you'll have them
+Его конус ||| Their Light Cone
+Особые проездные ||| Special Passes
+Звёздный свет ||| Undying Starlight
+Нефрита в день ||| Jade per day
+Пропуск снабжения (+90 в день) ||| Express Supply Pass (+90 a day)
+Счётчик персонажа ||| Character pity
+гарант ||| guaranteed
+Счётчик конуса ||| Light Cone pity
+Взять из истории ||| Take from history
+счётчик и гарант — из вашей истории ||| pity and guarantee — from your history
+загрузите историю — счётчик подставится сам ||| load your history — pity will fill in automatically
+Без доната в среднем выходит ≈220 нефрита в день вместе с событиями и новыми локациями. 160 нефрита = 1 прыжок, 20 звёздного света = 1 проездной. ||| Free-to-play averages ≈220 jade a day including events and new areas. 160 jade = 1 warp, 20 Undying Starlight = 1 pass.
+Поиск: имя или дата (2024-05) ||| Search: name or date (2024-05)
+Все баннеры ||| All banners
+найдено: {n} ||| found: {n}
+Показать ещё ({n}) ||| Show more ({n})
+«№» — на каком прыжке после прошлой звезды той же редкости она выпала. Время — как в игре (время сервера). ||| “#” — on which warp since the previous star of the same rarity it dropped. Times are as in the game (server time).
+№ {n} ||| #{n}
+без 5★ ||| no 5★
+Сколько потрачено ||| How much was spent
+Всего ≈{j} звёздного нефрита — это {n} прыжков ||| Total ≈{j} Stellar Jade — that's {n} warps
+Прыжки по месяцам ||| Warps by month
+По баннерам ||| By banner
+новые сверху ||| newest first
+Пока нет прыжков на событийных баннерах ||| No warps on event banners yet
+Каждый прыжок считается как 160 нефрита, даже если он был за проездной. ||| Every warp counts as 160 jade, even if it was made with a pass.
+История этого аккаунта удалена ||| This account's history was deleted
+Конус ||| Light Cone
+Коллаб: персонаж ||| Collab: character
+Коллаб: конус ||| Collab: Light Cone
+Стандартный ||| Standard
+Новичка ||| Beginner
+Китай ||| China
+Удача ||| Luck
+Копилка ||| Savings
+Вся история ||| Full history
+Траты ||| Spending
+# прокачка 2.1
+{r} забег ||| {r} run
+{r} забега ||| {r} runs
+{r} забегов ||| {r} runs
+Золотой чашелист — опыт персонажей ||| Calyx (Golden) — character EXP
+Золотой чашелист — опыт конусов ||| Calyx (Golden) — Light Cone EXP
+Золотой чашелист — кредиты ||| Calyx (Golden) — Credits
+Багровый чашелист ||| Calyx (Crimson)
+Застойная тень ||| Stagnant Shadow
+Эхо войны ||| Echo of War
+Уровень ||| Level
+✦ — уже возвышен ||| ✦ — already ascended
+Уровень конуса ||| Light Cone level
+текущий уровень и следы — из файла сканера ||| current level and traces — from the scanner file
+текущий уровень и следы — из профиля по UID ||| current level and traces — from the UID profile
+нет данных о прокачке — считаем с 1 уровня ||| no progress data — counting from level 1
+Всего ≈{tp} энергии — это ≈{d} дн. (240 энергии в день) ||| Total ≈{tp} Power — that's ≈{d} days (240 Power a day)
+«Эхо войны» — не больше 3 раз в неделю: ≈{w} нед. ||| “Echo of War” — 3 times a week max: ≈{w} weeks
+Сегодня лучше всего потратить энергию на ||| Today, the best use of your Power is
+{tp} энергии ||| {tp} Power
+Примерно, для уровня Равновесия 6: чашелист — 10 энергии, тень и эхо войны — 30. Материалы врагов (ядра, детали и т. п.) падают с противников и в энергию не входят. ||| Approximate, for Equilibrium Level 6: Calyx — 10 Power, Shadow and Echo of War — 30. Enemy materials (cores, parts, etc.) drop from enemies and are not counted.
+конус ||| Light Cone
+Опыт считается в «Путеводителях путешественника» (20 000 опыта), опыт конусов — в «Очищенном эфире» (6 000). Кредиты — вместе с повышением уровня. Данные: StarRailRes. ||| EXP is counted in Traveler's Guides (20,000 EXP), Light Cone EXP — in Refined Aether (6,000). Credits include leveling costs. Data: StarRailRes.
+осталось открыть: {n} из {m} ||| left to unlock: {n} of {m}
+того же пути ||| of the same Path
+не прокачивать ||| don't level
+Энергию сегодня — на ||| Spend Power today on
+{tp} энергии по плану «Прокачки» ||| {tp} Power per your Planner
+открыть план ||| open plan
+Посчитать материалы, опыт и энергию — от текущей прокачки до максимума ||| Calculate materials, EXP and Power — from current progress to max
+В план прокачки ||| Add to Planner
+Не получилось открыть «Прокачку» — проверьте интернет ||| Couldn't open the Planner — check your internet connection
+Синхронизация: добавлено отметок с другого компьютера — {n} ||| Sync: marks added from another computer — {n}
+Синхронизация: прогресс обновлён с другого компьютера ||| Sync: progress updated from another computer
+Мини-окно: карта в углу экрана. Вернуть обычный вид — кнопка справа вверху ||| Mini window: the map sits in a screen corner. To restore the normal view, use the button at the top right
+Обычный размер окна ||| Normal window size
+Разрешение экрана изменилось — положение мини-карты пересчитано ||| Screen resolution changed — minimap position recalculated
+Похоже, мини-карта сместилась (другой размер окна игры?). Откройте настройку мини-карты — круг найдётся сам. ||| The minimap seems to have moved (different game window size?). Open minimap setup — the circle will be found automatically.
+ТП ||| TP
+Перейти: {f} ||| Go to: {f}
+телепортов по пути: {n} ||| teleports on the way: {n}
+потом: {f} ||| then: {f}
+На этом этаже всё собрано. Дальше: {f} — ещё {n} ||| Everything on this floor is collected. Next: {f} — {n} more
+Этаж собран! Дальше: {f} — ещё {n} ||| Floor complete! Next: {f} — {n} more
+Персонаж на карте · точность {q} ||| Character on map · accuracy {q}
+Этаж собран → {f} ({n}) ||| Floor complete → {f} ({n})
+Отметить как собранное ||| Mark as collected
+Без этажа ||| No floor
+сейчас ||| now
+В 2D-уровнях и помещениях ещё {n} ||| {n} more in 2D levels and interiors
+Ещё в этом мире ||| More in this world
+осталось {n} из {t} ||| {n} of {t} left
+осталось {n} ||| {n} left
+ближайшие сверху ||| nearest first
+Здесь всё собрано 🎉 ||| Everything here is collected 🎉
+Нажмите на строку — карта покажет место. Фото и советы — от игроков star-rail-map. ||| Click a row — the map will show the spot. Photos and tips are from star-rail-map players.
+Нужен активированный ключ (страница «Активация») ||| An activated key is required («Activation» page)
+Выключена ||| Off
+Синхронизация… ||| Syncing…
+Нет связи с сервером — повторим позже ||| No connection to the server — will retry later
+Сервер не подтвердил ключ на этом компьютере ||| The server didn't confirm the key on this computer
+Прогресс слишком большой для облака ||| Progress is too large for the cloud
+Сервер синхронизации пока недоступен — повторим позже ||| Sync server is unavailable for now — will retry later
+Готово · {t} ||| Done · {t}
+новые отметки отправятся в течение 15 минут ||| new marks will be sent within 15 minutes
+Включена — первая синхронизация через несколько секунд ||| On — first sync in a few seconds
+Прогресс синхронизирован ||| Progress synced
+день ||| day
+продлить на FunPay ||| renew on FunPay
+Что осталось собрать ||| What's left to collect
+Что осталось собрать (с фото) ||| What's left to collect (with photos)
+Мини-окно в углу экрана ||| Mini window in screen corner
+Мини-окно в углу экрана вкл/выкл ||| Mini window in screen corner on/off
+маршрут: быстрее телепортом ||| route: faster by teleport
+Телепорты к якорям, если так быстрее (значок «ТП» на карте) ||| Teleport to anchors when faster («TP» badge on the map)
+Собрано: ||| Collected:
+отложено ||| postponed
+Нравится программа? ||| Enjoying the app?
+Оставьте отзыв на FunPay — это очень помогает автору ||| Leave a review on FunPay — it really helps the author
+Оставить отзыв ||| Leave a review
+Не показывать ||| Don't show again
+Синхронизация между компьютерами ||| Sync between computers
+Отметки, заметки и свои метки — одинаковые на всех ваших ПК с этим ключом. Заодно это копия прогресса в облаке ||| Marks, notes and custom pins — the same on all your PCs with this key. It's also a cloud backup of your progress
+Состояние ||| Status
+Синхронизировать сейчас ||| Sync now
+«{m}»: осталось {n} из {t} ||| “{m}”: {n} of {t} left

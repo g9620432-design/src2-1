@@ -1,0 +1,20 @@
+{
+  "name": "hsr-chest-overlay",
+  "productName": "HSR Chest Overlay",
+  "version": "2.1.0",
+  "description": "Оверлей-карта сундуков Honkai: Star Rail поверх игры",
+  "main": "boot.js",
+  "author": "z1kzak",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "koffi": "2.15"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.0",
+    "electron": "^38.8.6",
+    "leaflet": "^1.9.4",
+    "pngjs": "^7.0.0",
+    "resedit": "^3.1.0"
+  }
+}

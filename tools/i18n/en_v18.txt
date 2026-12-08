@@ -1,0 +1,12 @@
+Не тот — соседний ||| Wrong one — mark the other
+Локация не подтвердилась — вернула карту «{name}» ||| Location not confirmed — switched back to “{name}”
+Отмечать и без клавиши, если пройти вплотную (≈{n} м) — может ошибаться ||| Also mark without a key when walking right next to it (≈{n} m) — may be wrong
+Кадров в секунду (пока персонаж идёт; стоит — реже, само) ||| Frames per second (while walking; fewer automatically when standing)
+Плавное движение. ||| Smooth movement.
+Точка персонажа, карта и значки на мини-карте игры двигаются плавно (до 30 кадров/с) и без задержки — видно, где персонаж сейчас. ||| The character dot, the map and the icons on the game minimap move smoothly (up to 30 fps) and without lag — you see where the character is right now.
+Карта не «прыгает» на чужую локацию. ||| The map no longer jumps to a wrong location.
+В помещении или уровне, которого нет на карте, программа остаётся на текущей карте; новая выбирается сразу только после загрузочного экрана, иначе — после проверки. Не подтвердилась — вернётся прежняя. ||| In a room or level that isn't on the map, the app stays on the current map; a new map is picked right away only after a loading screen, otherwise after a check. If it isn't confirmed, the previous map comes back.
+Легче для компьютера. ||| Lighter on your PC.
+Распознавание примерно в 3 раза быстрее, а пока персонаж стоит — почти без нагрузки. ||| Recognition is about 3× faster, and while the character stands still there is almost no load.
+Автоотметка точнее. ||| More accurate auto-marking.
+Радиус в метрах (одинаковый на всех картах), отметка по следующему кадру, если позиция не успела обновиться, и кнопка «Не тот — соседний». ||| Radius in meters (the same on every map), marking on the next frame if the position hasn't updated yet, and a “Wrong one — mark the other” button.

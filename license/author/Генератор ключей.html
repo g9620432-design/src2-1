@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Генератор ключей — HSR Chest Overlay</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --bg: #17112e; --card: #241a46; --line: #3a2d6b; --txt: #efeaff; --dim: #a99fd0; --acc: #8a68ff; --ok: #5be39a; --bad: #ff6b8a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: radial-gradient(ellipse at top, #3a2378, var(--bg) 60%); color: var(--txt); font: 14px/1.5 "Segoe UI", system-ui, sans-serif; min-height: 100vh; }
+  main { max-width: 760px; margin: 0 auto; padding: 28px 18px 60px; }
+  h1 { font-size: 22px; margin: 0 0 4px; } .sub { color: var(--dim); margin: 0 0 20px; }
+  .card { background: rgba(36, 26, 70, .85); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; margin-bottom: 14px; }
+  .card h2 { font-size: 15px; margin: 0 0 10px; }
+  label { display: block; color: var(--dim); font-size: 12.5px; margin: 10px 0 4px; }
+  input[type=text], input[type=date], textarea, select { width: 100%; padding: 9px 11px; border-radius: 10px; border: 1px solid var(--line); background: #1b1438; color: var(--txt); font: inherit; outline: none; }
+  textarea { font: 12.5px/1.45 Consolas, ui-monospace, monospace; word-break: break-all; resize: vertical; }
+  input:focus, textarea:focus, select:focus { border-color: var(--acc); }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; } .row > div { flex: 1; min-width: 200px; }
+  .seg { display: inline-flex; background: #1b1438; border: 1px solid var(--line); border-radius: 11px; padding: 3px; gap: 3px; }
+  .seg button { border: 0; background: none; color: var(--dim); padding: 7px 14px; border-radius: 8px; font: inherit; cursor: pointer; }
+  .seg button.on { background: var(--acc); color: #fff; }
+  .btn { display: inline-block; border: 1px solid var(--line); background: #2e2259; color: var(--txt); padding: 9px 16px; border-radius: 11px; font: inherit; font-weight: 600; cursor: pointer; margin: 12px 8px 0 0; }
+  .btn.primary { background: linear-gradient(135deg, #9c7bff, #6b46f0); border-color: transparent; }
+  .btn:disabled { opacity: .5; cursor: default; }
+  .chk { display: flex; align-items: center; gap: 8px; color: var(--dim); margin-top: 10px; font-size: 13px; }
+  .st { font-size: 13px; margin-top: 8px; } .st.ok { color: var(--ok); } .st.bad { color: var(--bad); }
+  .hint { color: var(--dim); font-size: 12.5px; margin: 8px 0 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; } td, th { text-align: left; padding: 6px 4px; border-bottom: 1px solid var(--line); } th { color: var(--dim); font-weight: 600; }
+  code { background: #1b1438; padding: 1px 6px; border-radius: 6px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Генератор ключей HSR Chest Overlay</h1>
+  <p class="sub">Только для автора. Работает без интернета. Никому не отправляйте этот файл вместе с секретным ключом.</p>
+
+  <div class="card" id="keyCard">
+    <h2>1. Секретный ключ подписи</h2>
+    <div id="keyNeed">
+      <label>Выберите файл <code>LICENSE_SECRET_KEY.txt</code> или вставьте его содержимое</label>
+      <input type="file" id="keyFile" accept=".txt,.pem">
+      <textarea id="keyText" rows="3" placeholder="-----BEGIN PRIVATE KEY----- …" style="margin-top:8px"></textarea>
+      <label class="chk"><input type="checkbox" id="keyRemember" checked> Запомнить на этом компьютере</label>
+      <button class="btn primary" id="keyLoad">Загрузить ключ</button>
+    </div>
+    <div id="keyHave" hidden><span class="st ok">✓ Ключ подписи загружен.</span> <button class="btn" id="keyForget" style="margin-top:0">Забыть</button></div>
+    <div class="st bad" id="keyErr"></div>
+  </div>
+
+  <div class="card">
+    <h2>2. Ключи для FunPay (автовыдача)</h2>
+    <p class="hint" style="margin-top:0">Личные ключи с номерами: «FunPay #001», «FunPay #002»… Номер виден покупателю в программе — по нему вы узнаете, чей ключ утёк.</p>
+    <div class="row">
+      <div><label>Сколько ключей</label><input type="text" id="bCount" value="20" inputmode="numeric"></div>
+      <div><label>Имя (к нему добавится номер)</label><input type="text" id="bPrefix" value="FunPay #" maxlength="16"></div>
+      <div><label>Начать с номера</label><input type="text" id="bStart" inputmode="numeric"></div>
+    </div>
+    <div class="row">
+      <div><label>Срок</label><select id="bTerm"><option value="0">Навсегда</option><option value="7">7 дней (с активации)</option><option value="14">14 дней (с активации)</option><option value="30">30 дней (с активации)</option><option value="date">До даты…</option></select></div>
+      <div id="bUntilBox" hidden><label>Действует до (включительно)</label><input type="date" id="bUntil"></div>
+    </div>
+    <button class="btn primary" id="bGen">Создать пачку</button>
+    <div class="st bad" id="bErr"></div>
+    <div id="bOut" hidden>
+      <label>Ключи — по одному в строке (для автовыдачи на FunPay)</label>
+      <textarea id="bKeys" rows="8" readonly></textarea>
+      <button class="btn" id="bCopy">Скопировать ключи</button><button class="btn" id="bTxt">Скачать .txt</button><button class="btn" id="bCsv">Скачать таблицу (номер, ID, ключ)</button>
+      <label>Текст для описания лота</label>
+      <textarea id="bDesc" rows="9" readonly></textarea>
+      <button class="btn" id="bCopyDesc">Скопировать описание</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>3. Один ключ</h2>
+    <p class="hint" style="margin-top:0">Для друга, тестера или покупателя, которому вы отправляете ключ вручную в чате FunPay. Имя видно в программе.</p>
+    <div class="row">
+      <div><label>Имя в программе (ник покупателя)</label><input type="text" id="name" maxlength="24"></div>
+    </div>
+    <div class="row">
+      <div><label>Срок</label><select id="sTerm"><option value="0">Навсегда</option><option value="7">7 дней (с активации)</option><option value="14">14 дней (с активации)</option><option value="30">30 дней (с активации)</option><option value="date">До даты…</option></select></div>
+      <div id="untilBox" hidden><label>Действует до (включительно)</label><input type="date" id="until"></div>
+    </div>
+    <button class="btn primary" id="gen">Создать ключ</button>
+    <div class="st bad" id="genErr"></div>
+    <div id="outCard" hidden>
+      <label>Ключ (ID <b id="outId"></b>)</label>
+      <textarea id="outKey" rows="3" readonly></textarea>
+      <button class="btn" id="copyKey">Скопировать ключ</button>
+      <label>Сообщение покупателю</label>
+      <textarea id="outPost" rows="7" readonly></textarea>
+      <button class="btn" id="copyPost">Скопировать сообщение</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Чей это ключ?</h2>
+    <p class="hint" style="margin-top:0">Вставьте ключ, который нашли в открытом доступе, — покажу имя, срок и ID для отзыва.</p>
+    <textarea id="chkKey" rows="3" placeholder="HSRO-…"></textarea>
+    <button class="btn" id="chkGo">Проверить</button>
+    <div class="st" id="chkOut"></div>
+  </div>
+
+  <div class="card">
+    <h2>Выданные ключи</h2>
+    <table><thead><tr><th>Создан</th><th>Имя</th><th>Срок</th><th>ID</th></tr></thead><tbody id="hist"></tbody></table>
+    <button class="btn" id="hCsv">Скачать весь список (CSV)</button>
+    <p class="hint">Если ключ утёк в открытый доступ — добавьте его ID в файл <code>app-release.json</code> репозитория данных:
+      <code>"revoked": ["ID1", "ID2"]</code>. Через несколько часов программа перестанет его принимать.</p>
+  </div>
+</main>
+<script>
+(function () {
+  'use strict';
+  const $ = (id) => document.getElementById(id);
+  const EPOCH = Date.UTC(2024, 0, 1), DAY = 864e5;
+  let priv = null;
+  const pad = (n) => String(n).padStart(2, '0');
+  const iso = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  const ru = (s) => { const [y, m, d] = s.split('-'); return `${d}.${m}.${y}`; };
+  const dayNum = (s) => Math.round((Date.parse(s + 'T00:00:00Z') - EPOCH) / DAY);
+  const b64u = (u8) => { let s = ''; for (const b of u8) s += String.fromCharCode(b); return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); };
+
+  async function importPem(pem) {
+    const m = String(pem).match(/-----BEGIN PRIVATE KEY-----([\s\S]+?)-----END PRIVATE KEY-----/);
+    if (!m) throw new Error('Это не ключ: нужен текст между строками BEGIN PRIVATE KEY и END PRIVATE KEY');
+    const der = Uint8Array.from(atob(m[1].replace(/\s+/g, '')), (c) => c.charCodeAt(0));
+    if (!crypto.subtle) throw new Error('Браузер не поддерживает подпись. Откройте файл в свежем Chrome, Edge или Яндекс Браузере');
+    try { return await crypto.subtle.importKey('pkcs8', der, { name: 'Ed25519' }, false, ['sign']); }
+    catch (e) { throw new Error('Не удалось прочитать ключ. Если браузер старый — обновите Chrome или Edge. (' + e.message + ')'); }
+  }
+  function showKey(on) { $('keyNeed').hidden = on; $('keyHave').hidden = !on; }
+  $('keyFile').onchange = async () => { const f = $('keyFile').files[0]; if (f) $('keyText').value = await f.text(); };
+  $('keyLoad').onclick = async () => {
+    $('keyErr').textContent = '';
+    try { const pem = $('keyText').value; priv = await importPem(pem); if ($('keyRemember').checked) localStorage.setItem('hsro.pem', pem); showKey(true); }
+    catch (e) { $('keyErr').textContent = e.message; }
+  };
+  $('keyForget').onclick = () => { localStorage.removeItem('hsro.pem'); priv = null; $('keyText').value = ''; showKey(false); };
+  (async () => { const pem = localStorage.getItem('hsro.pem'); if (pem) { try { priv = await importPem(pem); showKey(true); } catch (e) { /* */ } } })();
+
+  $('sTerm').onchange = () => { $('untilBox').hidden = $('sTerm').value !== 'date'; };
+  // срок из списка: { days } — ключ на N дней с первой активации (нужна программа 1.9+), { until } — до даты, {} — навсегда
+  const termOf = (sel, dateId) => { const v = $(sel).value; if (v === 'date') return { until: $(dateId).value, date: true }; return +v ? { days: +v } : {}; };
+  const termTxt = (t) => (t.days ? `на ${t.days} дней (срок идёт с момента активации)` : t.until ? 'до ' + ru(t.until) + ' включительно' : 'навсегда');
+
+  async function makeKey(k, nameStr, untilIso, days) {
+    const name = nameBytes(nameStr);
+    const p = new Uint8Array(6 + name.length); const dv = new DataView(p.buffer);
+    if (days) { p[0] = 2; p[1] = 3; dv.setUint16(2, days); } else { p[0] = 1; p[1] = k === 'sub' ? 1 : 2; dv.setUint16(2, untilIso ? dayNum(untilIso) : 0); }
+    dv.setUint16(4, dayNum(iso(new Date()))); p.set(name, 6);
+    const sig = new Uint8Array(await crypto.subtle.sign({ name: 'Ed25519' }, priv, p));
+    const all = new Uint8Array(p.length + 64); all.set(p); all.set(sig, p.length);
+    const id = b64u(new Uint8Array(await crypto.subtle.digest('SHA-256', sig))).slice(0, 8);
+    return { key: 'HSRO-' + b64u(all), id, name: new TextDecoder().decode(name), until: days ? '' : (untilIso || ''), days: days || 0 };
+  }
+  const getHist = () => JSON.parse(localStorage.getItem('hsro.hist') || '[]');
+  const addHist = (list) => { const h = getHist(); for (const x of list) h.unshift({ at: iso(new Date()), name: x.name, until: x.until, days: x.days || 0, id: x.id }); localStorage.setItem('hsro.hist', JSON.stringify(h.slice(0, 5000))); hist(); };
+  function download(name, text, type) { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff' + text], { type: type || 'text/plain;charset=utf-8' })); a.download = name; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500); }
+  function nameBytes(s) { const enc = new TextEncoder(); let out = ''; for (const ch of s.trim()) { if (enc.encode(out + ch).length > 48) break; out += ch; } return enc.encode(out); }
+  $('gen').onclick = async () => {
+    $('genErr').textContent = '';
+    if (!priv) { $('genErr').textContent = 'Сначала загрузите секретный ключ подписи (шаг 1)'; return; }
+    const t = termOf('sTerm', 'until');
+    if (t.date && !/^\d{4}-\d{2}-\d{2}$/.test(t.until)) { $('genErr').textContent = 'Укажите дату «Действует до» или выберите другой срок'; return; }
+    if (t.date && t.until < iso(new Date())) { $('genErr').textContent = 'Дата уже прошла'; return; }
+    const nmIn = $('name').value.trim();
+    if (!nmIn) { $('genErr').textContent = 'Укажите имя (ник покупателя)'; return; }
+    const r = await makeKey('personal', nmIn, t.until || '', t.days || 0);
+    $('outKey').value = r.key; $('outId').textContent = r.id; $('outCard').hidden = false;
+    $('outPost').value = `Спасибо за покупку! Ваш ключ HSR Chest Overlay (${termTxt(t)}):\n\n${r.key}\n\nКак активировать: откройте программу → «Активация» → вставьте ключ → «Активировать».\nКлюч личный — не передавайте его другим: опубликованные ключи отключаются.`;
+    addHist([r]);
+  };
+
+  // пачка для FunPay
+  const nextNum = (prefix) => { let m = 0; for (const x of getHist()) if (x.name.startsWith(prefix)) { const n = parseInt(x.name.slice(prefix.length), 10); if (n > m) m = n; } return m + 1; };
+  const fillStart = () => { $('bStart').value = nextNum($('bPrefix').value); };
+  $('bPrefix').oninput = fillStart; fillStart();
+  $('bTerm').onchange = () => { $('bUntilBox').hidden = $('bTerm').value !== 'date'; };
+  let batch = [];
+  $('bGen').onclick = async () => {
+    $('bErr').textContent = '';
+    if (!priv) { $('bErr').textContent = 'Сначала загрузите секретный ключ подписи (шаг 1)'; return; }
+    const n = parseInt($('bCount').value, 10), start = parseInt($('bStart').value, 10) || 1, prefix = $('bPrefix').value;
+    if (!(n >= 1 && n <= 500)) { $('bErr').textContent = 'Количество — от 1 до 500'; return; }
+    const t = termOf('bTerm', 'bUntil'), until = t.until || '';
+    if (t.date && (!/^\d{4}-\d{2}-\d{2}$/.test(until) || until < iso(new Date()))) { $('bErr').textContent = 'Укажите будущую дату «Действует до» или выберите другой срок'; return; }
+    const width = Math.max(3, String(start + n - 1).length);
+    $('bGen').disabled = true; batch = [];
+    try { for (let i = 0; i < n; i++) batch.push(await makeKey('personal', prefix + String(start + i).padStart(width, '0'), until, t.days || 0)); }
+    finally { $('bGen').disabled = false; }
+    addHist(batch.slice().reverse());
+    $('bKeys').value = batch.map((x) => x.key).join('\n');
+    $('bDesc').value = `Ключ активации HSR Chest Overlay — ${termTxt(t)}.\nКарта всех сундуков Honkai: Star Rail поверх игры, отслеживание персонажа, сборки, оценка реликвий, калькулятор урона.\n\nПосле оплаты вы сразу получите ключ (строка HSRO-…).\nКак активировать: установите программу → в лаунчере откройте «Активация» → вставьте ключ → «Активировать».\nПеред покупкой можно попробовать бесплатно: «Активация» → «Попробовать бесплатно» (3 дня).\nКлюч личный — не передавайте его другим: опубликованные ключи отключаются.`;
+    $('bOut').hidden = false; fillStart();
+  };
+  const stamp = () => iso(new Date());
+  $('bCopy').onclick = () => copy('bKeys'); $('bCopyDesc').onclick = () => copy('bDesc');
+  $('bTxt').onclick = () => download(`keys-${stamp()}.txt`, batch.map((x) => x.key).join('\r\n') + '\r\n');
+  const csv = (rows) => rows.map((r) => r.map((v) => `"${String(v).replace(/"/g, '""')}"`).join(';')).join('\r\n') + '\r\n';
+  $('bCsv').onclick = () => download(`keys-${stamp()}.csv`, csv([['Имя', 'Срок', 'ID', 'Ключ'], ...batch.map((x) => [x.name, x.days ? x.days + ' дн. с активации' : x.until ? ru(x.until) : 'бессрочно', x.id, x.key])]), 'text/csv;charset=utf-8');
+  $('hCsv').onclick = () => download(`all-keys-${stamp()}.csv`, csv([['Создан', 'Имя', 'Срок', 'ID'], ...getHist().map((x) => [ru(x.at), x.name, x.days ? x.days + ' дн. с активации' : x.until ? ru(x.until) : 'бессрочно', x.id])]), 'text/csv;charset=utf-8');
+
+  // чей ключ
+  $('chkGo').onclick = async () => {
+    const out = $('chkOut'); out.className = 'st';
+    try {
+      const s = $('chkKey').value.replace(/\s+/g, '').replace(/^HSRO-/i, '');
+      const bin = Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((s.length + 3) % 4)), (c) => c.charCodeAt(0));
+      if (bin.length < 70 || (bin[0] !== 1 && bin[0] !== 2)) throw 0;
+      const p = bin.subarray(0, bin.length - 64), sig = bin.subarray(bin.length - 64), dv = new DataView(p.buffer, p.byteOffset);
+      const exp = dv.getUint16(2), name = new TextDecoder().decode(p.subarray(6));
+      const id = b64u(new Uint8Array(await crypto.subtle.digest('SHA-256', sig))).slice(0, 8);
+      const d = (n) => iso(new Date(EPOCH + n * DAY + new Date().getTimezoneOffset() * 6e4));
+      out.innerHTML = `Имя: <b>${name.replace(/</g, '&lt;')}</b> · ${bin[0] === 2 ? 'на ' + exp + ' дней с активации' : exp ? 'до ' + ru(d(exp)) : 'бессрочный'} · выдан ${ru(d(dv.getUint16(4)))} · ID <code>${id}</code>`;
+    } catch (e) { out.className = 'st bad'; out.textContent = 'Это не ключ HSRO- или он скопирован не полностью'; }
+  };
+  const copy = (id) => { $(id).select(); navigator.clipboard ? navigator.clipboard.writeText($(id).value) : document.execCommand('copy'); };
+  $('copyKey').onclick = () => copy('outKey'); $('copyPost').onclick = () => copy('outPost');
+  function hist() {
+    const h = getHist().slice(0, 300);
+    $('hist').innerHTML = h.length ? h.map((x) => `<tr><td>${ru(x.at)}</td><td>${x.name.replace(/</g, '&lt;')}</td><td>${x.days ? x.days + ' дн. с активации' : x.until ? ru(x.until) : 'бессрочно'}</td><td><code>${x.id}</code></td></tr>`).join('') : '<tr><td colspan="4" style="color:var(--dim)">Пока пусто</td></tr>';
+  }
+  hist();
+})();
+</script>
+</body>
+</html>

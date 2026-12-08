@@ -1,0 +1,178 @@
+Голова ||| Head
+Руки ||| Hands
+Тело ||| Body
+Ноги ||| Feet
+Сфера ||| Sphere
+Канат ||| Rope
+Урон ||| Damage
+Поддержка ||| Support
+Лечение ||| Healer
+Щит ||| Shielder
+Базовая атака ||| Basic ATK
+Навык ||| Skill
+Суперспособность ||| Ultimate
+Доп. атака ||| Follow-up ATK
+Периодический урон ||| DoT
+Урон пробития ||| Break DMG
+Навык спутника ||| Memosprite Skill
+Талант спутника ||| Memosprite Talent
+Навык радости ||| Elation Skill
+Суперпробитие ||| Super Break
+Доп. урон ||| Additional DMG
+UID — это 9 или 10 цифр ||| A UID is 9 or 10 digits
+Игрок с таким UID не найден ||| No player with this UID
+В игре техобслуживание — попробуйте позже ||| The game is under maintenance — try later
+Слишком много запросов — подождите минуту ||| Too many requests — wait a minute
+Нет соединения с сервером профилей ||| No connection to the profile server
+Сервер профилей временно недоступен ||| The profile server is temporarily unavailable
+Файл не читается — нужен JSON ||| Can't read the file — a JSON file is required
+Формат файла не поддерживается ||| Unsupported file format
+Не удалось разобрать файл ||| Could not parse the file
+без конуса ||| no Light Cone
+только что ||| just now
+{n} мин назад ||| {n} min ago
+{n} ч назад ||| {n} h ago
+Идеально ||| Perfect
+Отлично ||| Excellent
+Хорошо ||| Good
+Неплохо ||| Decent
+Средне ||| Average
+Слабо ||| Weak
+Данные персонажей не загружены ||| Character data is not loaded
+Подключитесь к интернету — данные скачаются автоматически. ||| Connect to the internet — the data downloads automatically.
+Проверить обновления ||| Check for updates
+Загрузите свой аккаунт ||| Load your account
+Введите UID — персонажи с витрины профиля и их реликвии загрузятся сами. Пароль не нужен. ||| Enter your UID — characters from your profile showcase and their relics load automatically. No password needed.
+Загрузить ||| Load
+Файл сканера… ||| Scanner file…
+реликвий в инвентаре: {n} ||| relics in inventory: {n}
+Игрок ||| Player
+ур. ||| Lv.
+Персонажей: {n} ||| Characters: {n}
+обновлено ||| updated
+Обновить ||| Refresh
+Выйти ||| Sign out
+Не удалось загрузить профиль ||| Could not load the profile
+Загружено персонажей: {n} ||| Characters loaded: {n}
+Витрина пуста — добавьте персонажей на витрину профиля в игре ||| The showcase is empty — add characters to your profile showcase in the game
+Не удалось импортировать файл ||| Could not import the file
+Импортировано: реликвий {a} (новых {b}), персонажей {c} ||| Imported: {a} relics ({b} new), {c} characters
+Никого не нашли ||| Nobody found
+Любые 2 + 2 из этих ||| Any 2 + 2 of these
+4 шт. ||| 4 pcs
+2 шт. ||| 2 pcs
+Сборка ||| Build
+Мой билд ||| My build
+Команды ||| Teams
+Все персонажи ||| All characters
+лучший вариант ||| best choice
+Нет рекомендаций ||| No recommendations
+Комплекты реликвий ||| Relic sets
+Планарные украшения ||| Planar ornaments
+Основные характеристики ||| Main stats
+Доп. характеристики — что ценнее ||| Substats — what matters most
+Световой конус ||| Light Cone
+Сборки и оценки обновляются автоматически вместе с данными игры. ||| Builds and scores update automatically together with game data.
+Лучшие команды ||| Best teams
+Цифра справа — сколько участников команды есть у вас; зелёная — собрана вся команда. Нажмите на героя, чтобы открыть его. ||| The number on the right is how many team members you own; green means the whole team. Click a character to open it.
+Сколько участников команды есть у вас ||| How many team members you own
+Усиливает этих персонажей ||| Boosts these characters
+Для этого персонажа команды не указаны ||| No teams listed for this character
+Оценка билда ||| Build score
+Оценка билда: насколько он близок к хорошему (100%) ||| Build score: how close it is to a good build (100%)
+Характеристики в бою ||| Combat stats
+Что улучшить ||| What to improve
+Реликвии не надеты ||| No relics equipped
+Персонаж не наносит урон — смотрите оценку поддержки ||| This character doesn't deal damage — see the support rating
+Средний урон с учётом крита по одной цели 95 уровня, с командой из раздела «Команды». ||| Average damage including crits against one level 95 target, with the team from the “Teams” tab.
+цель ||| target
+из 100% ||| of 100%
+100% — хорошо собранный персонаж с реликвиями +15, 150%+ — почти идеал. ||| 100% is a well-built character with +15 relics, 150%+ is nearly perfect.
+Скорость ||| SPD
+Не удалось посчитать оценку для этого билда ||| Could not calculate a score for this build
++1 улучшение ||| +1 upgrade
+основной ||| main
+Комплект ||| Set
+Сколько процентов оценки даст каждое изменение. ||| How many score percent each change gives.
+Билд уже близок к лучшему — явных улучшений нет ||| The build is already close to the best — no obvious upgrades
+В корм ||| Fodder
+Оставить ||| Keep
+Качать ||| Level up
+Попробовать ||| Try it
+потенциал ||| potential
+Реликвий: {n} ||| Relics: {n}
+Реликвий пока нет ||| No relics yet
+Из профиля по UID и файлов сканера. Оценка — для ваших персонажей. ||| From your UID profile and scanner files. Scores are for your characters.
+Загрузите аккаунт по UID или файл сканера. А в игре откройте реликвию и нажмите Ctrl+Shift+R — оверлей оценит её прямо с экрана. ||| Load your account by UID or a scanner file. In the game, open a relic and press Ctrl+Shift+R — the overlay rates it right from the screen.
+Удалить реликвии из файлов и с экрана? Профиль по UID останется. ||| Delete relics from files and screen scans? Your UID profile stays.
+Удалить реликвии, добавленные из файлов и с экрана ||| Delete relics added from files and screen scans
+Очистить ||| Clear
+Ничего не нашли ||| Nothing found
+— не надета — ||| — not equipped —
+Надета ||| Equipped by
+для этого персонажа ||| for this character
+Оценка реликвии: 100% — идеальная для персонажа ||| Relic score: 100% is perfect for the character
+Все комплекты ||| All sets
+Любой основной ||| Any main stat
+Для моих персонажей ||| For my characters
+Для всех персонажей ||| For all characters
+Сначала лучшие ||| Best first
+По потенциалу ||| By potential
+Сначала худшие ||| Worst first
+Сначала новые ||| Newest first
+Поиск персонажа ||| Search character
+Только мои ||| Only mine
+UID, например 700123456 ||| UID, e.g. 700123456
+Файл из HSR-Scanner, Reliquary Archiver или сохранение HSR Optimizer — все персонажи и реликвии сразу ||| A file from HSR-Scanner, Reliquary Archiver or an HSR Optimizer save — all characters and relics at once
+Забыть аккаунт на этом компьютере ||| Forget the account on this computer
+В калькулятор ||| To calculator
+Есть у вас ||| You own it
+Считаем… это займёт несколько секунд ||| Calculating… this takes a few seconds
+Для этого персонажа оценка пока недоступна ||| A score isn't available for this character yet
+Персонаж ||| Character
+Эйдолон ||| Eidolon
+Наложение ||| Superimposition
+Команда ||| Team
+Вернуть мету ||| Reset to meta
+Мои ||| Mine
+лучший ||| best
+Реликвии (можно заменить на свои из инвентаря) ||| Relics (you can swap in your own from the inventory)
+Реликвии — этого персонажа нет в вашем аккаунте ||| Relics — this character is not in your account
+Посчитать оценку ||| Calculate score
+2–6 секунд ||| 2–6 seconds
+Не удалось посчитать ||| Calculation failed
+Проценты — разница с исходным билдом. ||| Percent shows the difference from the original build.
+есть ||| owned
+Команды — лучшие связки по расчётам сообщества; обновляются автоматически. ||| Teams are the best combinations by community calculations; they update automatically.
+Подбор из моих персонажей ||| Pick from my characters
+Загрузите аккаунт в «Персонажах», чтобы подобрать команды из своих героев ||| Load your account in “Characters” to pick teams from your own roster
+Данные: {v} ||| Data: {v}
+Доступна новая версия {v} ||| New version {v} available
+Скачиваем… ||| Downloading…
+Не удалось скачать обновление ||| Could not download the update
+Не подходит никому ||| Doesn't suit anyone
+Лучше всего подходит (из ваших героев) ||| Best for (from your characters)
+Лучше всего подходит ||| Best for
+Сохранить в «Реликвии» ||| Save to “Relics”
+Сканировать снова ||| Scan again
+Бета: проверьте, что характеристики распознаны верно. ||| Beta: check that the stats were recognized correctly.
+Реликвия не распознана ||| Relic not recognized
+Откройте реликвию в инвентаре или в экипировке героя так, чтобы её характеристики были видны в правой части экрана, и повторите. ||| Open the relic in the inventory or a character's equipment so its stats are visible on the right side of the screen, and try again.
+Что удалось прочитать ||| What was read
+Доп. характеристики не распознаны ||| Substats not recognized
+Сохранено ||| Saved
+Уже есть в списке ||| Already in the list
+Готовим распознавание… ||| Preparing recognition…
+Читаем реликвию с экрана… ||| Reading the relic from the screen…
+Первый запуск — несколько секунд, дальше быстрее. ||| First run takes a few seconds, then it's faster.
+Не получилось оценить реликвию ||| Could not rate the relic
+Данные персонажей ещё не загружены — откройте лаунчер, раздел «Персонажи». ||| Character data is not loaded yet — open the launcher, “Characters” section.
+Попробуйте ещё раз. ||| Please try again.
+Сборки и оценки ||| Builds and scores
+Урон по способностям ||| Damage by ability
+Все ||| All
+занято другой программой ||| taken by another program
+неверное сочетание ||| invalid combination
+шт. ||| pcs
+все этажи ||| all floors
+Не подходит этому персонажу ||| Not a fit for this character
